@@ -27,7 +27,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
 
 ## C
-- [admin] Close the Zoho account or remove mcgrath-ai.com from it, so its SPF warnings stop
+- [admin] Remove mcgrath-ai.com from the Zoho account itself (Zoho admin), so its warnings stop: DNS is on Cloudflare, so the Squarespace DNS edit changes nothing
 - [Faceless YouTube Shorts channel] Write one sentence: what finished means for the channel
 - [admin] Pick a sport to try: needs a shortlist of 3
 - [admin] Call Michael Troiani (check Monday 7 December 2026)
