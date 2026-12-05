@@ -37,7 +37,7 @@ Daily steps toward learning and delivering the services. Outreach and finding cu
 Google Workspace (owen@mcgrath-ai.com), Gmail (personal + business), Google Calendar (personal owenmcgrathbackup@gmail.com + McGrathAi), Apple Calendar on MacBook Pro (often offline), The Real World, Google Business Profile, Search Console, Instagram (mcgrath.ai), Facebook, LinkedIn, Loom, FormSubmit, Cloudflare (site), Squarespace (domain). Grok bot ("Clanker", CFO) holds pricing and offer decisions; specialist sub-bots for Local SEO, SEO, Google Ads, AI SEO, Meta Ads. Zoho off since Tuesday 1 December 2026. n8n being dropped.
 
 ## Connected
-Wanted: both Gmails and both Google Calendars, Apple Calendar. Connected in this tool: none yet (Saturday 5 December 2026). Read, draft only; I send myself.
+Wanted: both Gmails and both Google Calendars, Apple Calendar. Connected in this tool (Saturday 5 December 2026): Gmail and Google Calendar for the McGrathAi account only. Personal account and Apple Calendar not reachable. Curators: .claude/agents/calendar-curator.md, mail-curator.md. Read, draft only; I send myself.
 
 ## My brief
 Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90 words): top thing, today's plan, top three, what needs me, what's new. Full brief on the Daily Brief page.

@@ -8,9 +8,9 @@ Public contact (OK to show not yet confirmed): (860) 992-2956, stillwaterelectri
 Last contact: Saturday 5 December 2026 (I texted: no bowling Friday 11 December, I'm in NYC). New bowling date: unknown.
 Next: set the call.
 
-## Prospects, Batch 1 (10) and Batch 2 (10)
-Project: 1. First-touch emails from owen@mcgrath-ai.com, Thursday 3 and Friday 4 December 2026. No replies as of Saturday 5 December 2026.
-Next: Batch 2 Day 3 follow-up Sunday 6 December, Batch 1 Day 5 Monday 7 December, Batch 1 Day 7 Wednesday 9 December 2026. Drafts written, not sent. Names: unknown in this folder.
+## Prospects, Batches 1-3 (31 emails)
+Project: 1. From owen@mcgrath-ai.com. Batch 1: 11 sent Thursday 3 December 2026, Day 3 follow-ups sent Saturday 5 December (McIntosh Painting bounced). Batch 2: 10 sent Friday 4 December. Batch 3: 10 sent Saturday 5 December. No replies as of Saturday 5 December 2026 16:50. Names and addresses: in Sent mail.
+Next: Batch 2 Day 3 Sunday 6 December, Batch 1 Day 5 Monday 7 December, Batch 3 Day 3 Tuesday 8 December, Batch 1 Day 7 Wednesday 9 December 2026.
 
 ## Lucas / Sprinkler Pros
 Form lead was fake. No action.
