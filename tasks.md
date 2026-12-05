@@ -19,7 +19,11 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Write 5 simple qualifying questions for the 15-minute Maps check call (from Arno Week 4)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Decide the cold email scaling plan: needs the plan text from the Grok bot (check Monday 7 December 2026)
-- [Website, mcgrath-ai.com] Send me a screenshot of your own Google Business Profile (reviews, categories, posts) so I can check it
+- [Website, mcgrath-ai.com] Ask Billy for an honest Google review of McGrathAi once his site is live (your profile has 0 reviews)
+- [Website, mcgrath-ai.com] Add 3 real photos to your Google profile: you, your logo, a screenshot of Billy's site
+- [Website, mcgrath-ai.com] Post your first update on your Google profile (Add update)
+- [Website, mcgrath-ai.com] Redirect mcgrath-ai.com/book-review to /free-google-business-profile-audit/ in Cloudflare: old page with old pitch and team@ email still shows on Google, now a 404
+- [Website, mcgrath-ai.com] Change your LinkedIn headline to match the offer: Local SEO for contractors, spelled McGrathAi
 - [Website, mcgrath-ai.com] Set the delivery time for the site rebuild offer (Grok guessed about a week)
 - [Website, mcgrath-ai.com] Add the site rebuild offer (997 USD first 3, then 1,997 USD) to mcgrath-ai.com: needs the delivery time
 - [First paying client] Find 10 new leads (daily)
@@ -39,6 +43,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [Website, mcgrath-ai.com] Sent screenshots of Google search and the Google profile (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] SPF checked: correct for Google Workspace; DKIM and DMARC set; Zoho warning harmless (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Disabled the old Netlify site (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Checked Google indexing: pages show for site:mcgrath-ai.com (Saturday 5 December 2026)
