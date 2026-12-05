@@ -43,4 +43,4 @@ Wanted: both Gmails and both Google Calendars, Apple Calendar. Connected in this
 Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90 words): top thing, today's plan, top three, what needs me, what's new. Full brief on the Daily Brief page.
 
 ## Campus advice
-None yet.
+- Arno, Local SEO SOP (as relayed from the Grok bot, Saturday 5 December 2026): no rebuild offer; website work is part of the Local SEO job and he puts no price on it. Step 4 is about an hour of fixes on the client's existing site: best title, one H1 with main category + town, H2s for services, name/address/phone in the footer, map embedded from the Google profile, review text, 10 FAQs, privacy, terms, sitemap and robots files. Later steps add service pages and area pages.
