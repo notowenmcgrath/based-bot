@@ -135,3 +135,5 @@ How the review looks. If this tool can show me a page (an artifact, a canvas, a 
 - (Saturday 5 December 2026) Never publish or use my personal cell for Google Maps chat.
 - (Saturday 5 December 2026) Prospects: I prefer email over text.
 - (Saturday 5 December 2026) Never use the old prices: 750, refund, 697, Coaching, 200.
+- (Saturday 5 December 2026) This folder is my private GitHub repo notowenmcgrath/based-bot, worked on from a cloud session. After every change to my files, commit and push, so nothing is lost when the session closes.
+- (Saturday 5 December 2026) "handover": give me one block to paste into my Grok bot with my rules, projects, people, tasks, decisions and recent log.

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a calm morning desk sheet; the owner's rules set the look
+   IDEA a chief of staff's one-page brief, answered by tapping
+   PICTURE the top three cards and the four header numbers
+   COLOUR pale grey-blue ground, white cards; blue date/buttons, red late, amber this week, green done, grey someday
+   TYPE Inter + JetBrains Mono for codes, dates, times
+   LAYOUT one 600px column; cards stack on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#eef2f7,#0e131b);--card:light-dark(#fff,#161d28);--ink:light-dark(#111827,#e8edf4);--soft:light-dark(#6b7280,#9aa5b5);--line:light-dark(#dde3ec,#273142);--blue:light-dark(#1d5fd6,#6ea2ff);--red:light-dark(#c62828,#ff7a7a);--amber:light-dark(#b26a00,#f2b24c);--green:light-dark(#1f8a4c,#5fd08f);--grey:light-dark(#8a94a3,#7d8796)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:auto;padding:24px 16px 120px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+h1{font-size:40px;line-height:1.05;letter-spacing:-.02em;margin:6px 0 12px}
+h1 span{display:block;color:var(--blue)}
+.lbl{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:28px 0 10px}
+.lbl b{color:var(--ink);margin-left:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.num b{display:block;font-size:24px;line-height:1.1}
+.num small{color:var(--soft);font-size:12px}
+.num.hot b{color:var(--red)}
+.soft{color:var(--soft)}
+.top3 .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px}
+.top3 .t{color:var(--blue)}
+.q{font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer}
+button.on{background:var(--blue);color:#fff}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.two .card{margin:0}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;margin-left:6px;border:1px solid currentColor;white-space:nowrap}
+.p-today{color:var(--blue)}.p-wait{color:var(--red)}
+.ctx{color:var(--soft);font-size:14px;margin-top:4px}
+.band{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;margin-bottom:10px}
+.band>header{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.band .lt{width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.band .nm{font-weight:700;flex:1}
+.band .tg{min-height:36px;font-size:13px;padding:0 10px}
+.band .items{padding:0 14px 6px}
+.band .items>div{border-top:1px solid var(--line);padding:10px 0}
+.band.closed .items{display:none}
+.due{color:var(--amber)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filters button{min-height:36px;font-size:13px;border-color:var(--line);color:var(--ink)}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.proj .card{margin:0}
+.pn{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:13px;margin-right:8px}
+.proj .none{border-color:var(--red)}
+.proj .none .nx{color:var(--red);font-weight:600}
+.up div{color:var(--soft);font-size:14px;padding:2px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;border-radius:14px;padding:4px 10px;background:var(--line);color:var(--ink)}
+.chip.miss{background:transparent;border:1.5px solid var(--amber);color:var(--amber)}
+.done li{list-style:none;padding:2px 0}.done li::before{content:"✓ ";color:var(--green);font-weight:700}
+.done ul{margin:0;padding:0}
+.ans{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px}
+.ans .in{max-width:608px;margin:auto;display:flex;gap:10px;align-items:center}
+.ans .mono{flex:1;font-size:13px;overflow-wrap:anywhere}
+.ans button{background:var(--blue);color:#fff}
+@media(max-width:600px){.head,.two{grid-template-columns:minmax(0,1fr)}h1{font-size:34px}}
+</style></head><body>
+<div class="wrap" id="app"><p class="mono soft">Loading brief…</p></div>
+<div class="ans"><div class="in"><span class="mono" id="line">Tap an answer…</span><button id="send">Copy</button></div></div>
+<script>
+const B={
+built:"16:28",tz:"Eastern",weekday:"Saturday",date:"5 December 2026",
+summary:"First brief, built at setup. Your work hours for today look done, so the top three are for tonight and Sunday. Sunday has two deadlines: Batch 2 follow-ups and the class PowerPoint.",
+stats:{decide:4,money:"0 USD",late:0,waiting:2},streak:"",
+top:[["Sun AM","L1","Send Batch 2 Day 3 follow-ups","Due Sunday; the only thing near money"],["Sun","L2","Finish the social media marketing PowerPoint","Due Sunday; you present Monday 09:30"],["Tonight","L4","Send Billy a time for the Stillwater call","Unblocks the case study; call sheet is ready"]],
+decide:[["D1","Website mcgrath-ai.com met its finish line: live, offer, contact.","today","Finished at setup by your own definition.",["close","keep open"]],["D2","Cold email scaling plan: still open.","today","Plan text is in the Grok bot, not here.",["decide now","park","drop"]],["D3","997 USD site rebuild offer (idea from the Grok bot).","today","Proposed, not confirmed.",["add it","no","later"]],["D4","Text to Billy: “Hey Billy, I'm in NYC Friday the 11th so I can't make bowling. Can we pick another day?”","today","To Billy Allen. You send it yourself.",["yes","change","no"]]],
+late:[],
+tasks:{A:[["L1","First paying client","Send Batch 2 Day 3 follow-ups from my drafts","Sun 6 Dec",0],["L2","admin","Finish social media marketing final PowerPoint","Sun 6 Dec",0],["L3","admin","Present in class 09:30","Mon 7 Dec",0]],B:[["L4","First paying client","Send Billy a time for the Stillwater call","check Mon 7 Dec",0],["L5","First paying client","Send Batch 1 Day 5 follow-ups","Mon 7 Dec",0],["L6","First paying client","Send Batch 1 Day 7 follow-ups","Wed 9 Dec",0],["L7","First paying client","Find 10 new leads","daily",0],["L8","Real World coursework","Do today's 30 Days To $10k/Month lesson","daily",0],["L9","admin","Set the first recorded talk with Peyton","check Tue 8 Dec",0]],C:[["L10","Faceless YouTube Shorts channel","Write one sentence: what finished means","",0],["L11","admin","Pick a sport to try: needs a shortlist of 3","",0]],D:[]},
+projects:[[1,"First paying client","an agreed exchange where I get paid and deliver","Send Batch 2 Day 3 follow-ups","Sun 6 Dec"],[2,"Real World coursework","full Business Mastery course list","Today's 30 Days lesson","daily"],[3,"Website, mcgrath-ai.com","live site with offer and contact (met)","",""],[4,"Faceless YouTube Shorts channel","unknown","",""]],
+waiting:[["W1","Prospects, Batch 1 + 2","a reply to 20 first-touch emails","Thu 3 Dec","Tue 8 Dec"],["W2","Billy Allen","domain choice and photos","Fri 4 Dec","Tue 8 Dec"]],
+coming:["Sun 6 Dec: class PowerPoint due; Batch 2 Day 3 follow-ups","Mon 7 Dec: class presentation 09:30; Peyton arrives; Batch 1 Day 5","Wed 9 Dec: Batch 1 Day 7 follow-ups","Fri 11 Dec: you're in New York City","Wed 16 Dec: brother home; Peyton leaves"],
+spot:["S1","Michael Troiani: twice-a-month call, last contact unknown.",["call this week","set a date","drop"]],
+projAsk:[["P1","Faceless YouTube Shorts channel: no finish line, no next task.",["next task","park","drop"]]],
+outcomes:["First paying client: all 20 prospects followed up (Day 3, 5, 7) and 10 new leads a day","First paying client: Stillwater call done and Billy's site live on his domain","Real World coursework: Week 3 of 30 Days To $10k/Month done"],
+cleared:["Setup done: rules, files, private repo","Stillwater call sheet built"],
+read:[["Your files, today",1],["Google Calendar, not connected",0],["Gmail, not connected",0],["Apple Calendar, not connected",0]]
+};
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ans={};
+const btns=(code,opts)=>'<div class="row">'+opts.map(o=>'<button data-c="'+esc(code)+'" data-o="'+esc(o)+'">'+esc(o)+'</button>').join("")+'</div>';
+const L=(t,n)=>'<div class="lbl">'+t+(n!==undefined?'<b>'+n+'</b>':'')+'</div>';
+const st=B.stats,hot=v=>(typeof v==="number"?v>0:!/^0\b/.test(v))?" hot":"";
+const cls={A:["As soon as possible","var(--red)",0],B:["This week","var(--amber)",0],C:["Someday","var(--grey)",1],D:["Hand it off","var(--blue)",1]};
+const projs=[...new Set(Object.values(B.tasks).flat().map(t=>t[1]))];
+let h='<p class="mono soft">Brief - '+esc(B.tz)+' - built '+esc(B.built)+'</p><div class="head"><div><h1>'+esc(B.weekday)+'<span>'+esc(B.date)+'</span></h1><p>'+esc(B.summary)+'</p></div><div class="nums">'+
+[["decide","decisions today"],["money","money on the table"],["late","late"],["waiting","waiting on others"]].map(([k,c])=>'<div class="num'+hot(st[k])+'"><b>'+esc(st[k])+'</b><small>'+c+'</small></div>').join("")+'</div></div>'+(B.streak?'<p class="soft" style="font-size:13px">'+esc(B.streak)+'</p>':'');
+h+=L("Top three today",B.top.length)+'<div class="top3">'+B.top.map(t=>'<div class="card"><span class="mono t">'+esc(t[0])+'</span><span><span class="mono soft">'+esc(t[1])+'</span> <span class="q">'+esc(t[2])+'</span><div class="ctx">'+esc(t[3])+'</div></span></div>').join("")+'</div>';
+if(B.decide.length)h+=L("Needs your call",B.decide.length)+'<div class="two">'+B.decide.map(d=>'<div class="card"><span class="mono">'+esc(d[0])+'</span><span class="pill '+(d[2]==="today"?"p-today":"p-wait")+'">'+esc(d[2])+'</span><div class="q" style="margin-top:4px">'+esc(d[1])+'</div><div class="ctx">'+esc(d[3])+'</div>'+btns(d[0],d[4])+'</div>').join("")+'</div>';
+if(B.late.length)h+=L("Running late",B.late.length)+B.late.map(t=>'<div class="card"><span class="q">'+esc(t[1])+'</span> <span class="pill p-wait">'+t[3]+' days late</span><div class="ctx">Was due '+esc(t[2])+'</div><div style="height:4px;background:var(--red);border-radius:2px;margin-top:8px;width:'+Math.min(100,t[3]*10)+'%"></div>'+btns(t[0],["done","new date","drop"])+'</div>').join("");
+const nT=Object.values(B.tasks).flat().length;
+h+=L("Tasks",nT)+'<div class="filters"><button class="on" data-f="">All</button>'+projs.map(p=>'<button data-f="'+esc(p)+'">'+esc(p)+'</button>').join("")+'</div>';
+h+=Object.entries(B.tasks).filter(([k,v])=>v.length).map(([k,v])=>'<section class="band'+(cls[k][2]?" closed":"")+'" style="--c:'+cls[k][1]+'"><header><span class="lt">'+k+'</span><span class="nm">'+cls[k][0]+' <span class="soft">'+v.length+'</span></span><button class="tg">'+(cls[k][2]?"Show":"Hide")+'</button></header><div class="items">'+v.map(t=>'<div data-p="'+esc(t[1])+'"><div class="mono soft">'+esc(t[0])+' · '+esc(t[1])+' · added '+(t[4]?t[4]+" days ago":"today")+(t[3]?' · <span class="due">'+esc(t[3])+'</span>':'')+'</div><div>'+esc(t[2])+'</div>'+btns(t[0],["done","tomorrow","+1 week",...["A","B","C"].filter(x=>x!==k).map(x=>"to "+x),"drop"])+'</div>').join("")+'</div></section>').join("");
+h+=L("Projects",B.projects.length)+'<div class="two proj">'+B.projects.map(p=>'<div class="card'+(p[3]?"":" none")+'"><div><span class="pn">'+p[0]+'</span><b>'+esc(p[1])+'</b></div><div class="ctx">Done when: '+esc(p[2])+'</div><div class="nx" style="margin-top:6px">'+(p[3]?'<b>Next: '+esc(p[3])+'</b> <span class="mono due">'+esc(p[4])+'</span>':'No next step yet.')+'</div></div>').join("")+'</div>';
+if(B.projAsk.length)h+=B.projAsk.map(p=>'<div class="card" style="margin-top:10px"><span class="mono">'+esc(p[0])+'</span> <span class="q">'+esc(p[1])+'</span>'+btns(p[0],p[2])+'</div>').join("");
+if(B.outcomes.length)h+=L("Proposed outcomes, next 7 days",B.outcomes.length)+'<div class="card">'+B.outcomes.map((o,i)=>'<div>'+(i+1)+'. '+esc(o)+'</div>').join("")+btns("Outcomes",["ok","change"])+'</div>';
+h+=L("Waiting for others",B.waiting.length)+(B.waiting.length?B.waiting.map(w=>'<div class="card"><span class="mono">'+esc(w[0])+'</span> <b>'+esc(w[1])+'</b>: '+esc(w[2])+'<div class="mono soft" style="margin-top:4px">since '+esc(w[3])+' · check '+esc(w[4])+'</div>'+btns(w[0],["arrived","chase"])+'</div>').join(""):'<div class="card soft">nothing waiting</div>');
+h+=L("Coming up",B.coming.length)+'<div class="up">'+B.coming.map(c=>'<div>'+esc(c)+'</div>').join("")+'</div>';
+if(B.spot)h+=L("Spotlight")+'<div class="card"><span class="mono">'+esc(B.spot[0])+'</span> <span class="q">'+esc(B.spot[1])+'</span>'+btns(B.spot[0],B.spot[2])+'</div>';
+if(B.cleared.length)h+=L("Cleared since the last brief",B.cleared.length)+'<div class="card done"><ul>'+B.cleared.map(c=>'<li>'+esc(c)+'</li>').join("")+'</ul></div>';
+h+=L("What I read for this")+'<div class="chips">'+B.read.map(r=>'<span class="chip'+(r[1]?"":" miss")+'">'+esc(r[0])+'</span>').join("")+'</div>';
+const app=document.getElementById("app");app.innerHTML=h;
+const line=document.getElementById("line");
+const render=()=>{const s=Object.entries(ans).map(([c,o])=>c+" "+o).join(", ");line.textContent=s||"Tap an answer…"};
+app.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.classList.contains("tg")){const s=b.closest(".band");s.classList.toggle("closed");b.textContent=s.classList.contains("closed")?"Show":"Hide";return}
+if(b.dataset.f!==undefined){app.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("on",x===b));app.querySelectorAll("[data-p]").forEach(t=>t.style.display=!b.dataset.f||t.dataset.p===b.dataset.f?"":"none");return}
+const c=b.dataset.c;if(!c)return;const same=ans[c]===b.dataset.o;
+b.parentElement.querySelectorAll("button").forEach(x=>x.classList.remove("on"));
+if(same)delete ans[c];else{ans[c]=b.dataset.o;b.classList.add("on")}render()});
+document.getElementById("send").addEventListener("click",async e=>{const t=line.textContent;if(t==="Tap an answer…")return;try{await navigator.clipboard.writeText(t);e.target.textContent="Copied: paste it to the bot"}catch(err){const r=document.createRange();r.selectNodeContents(line);getSelection().removeAllRanges();getSelection().addRange(r);e.target.textContent="Selected: copy and paste to the bot"}setTimeout(()=>e.target.textContent="Copy",3000)});
+}
+</script></body></html>
