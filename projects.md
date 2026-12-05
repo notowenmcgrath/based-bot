@@ -1,0 +1,23 @@
+# Projects
+
+## 1. First paying client
+Finished: an agreed exchange where I get paid and deliver the service.
+Stands: offer live (497 USD/month). Batch 1 (10 emails) sent Thursday 3 December 2026, Batch 2 (10) Friday 4 December 2026. No replies as of Saturday 5 December 2026 07:52. Billy Allen free case study (Stillwater) under way; call sheet ready.
+Next: send Batch 2 Day 3 follow-ups (due Sunday 6 December 2026).
+
+## 2. Real World coursework
+Finished: the full Business Mastery course list, starting with 30 Days To $10k/Month.
+Stands: Week 1 done Wednesday 2 December 2026, Week 2 done Thursday 3 December 2026.
+Next: today's 30 Days lesson (daily).
+
+## 3. Website, mcgrath-ai.com
+Finished: live site with a clear offer and a contact call to action. Met: live on Cloudflare with the 497 USD offer.
+Next: none. (Finished? Under Decide.)
+
+## 4. Faceless YouTube Shorts channel
+Started Friday 4 December 2026, separate from client work. High-paying niches, dubbed into several languages. Shorts block after McGrathAi work.
+Finished: unknown.
+Next: unknown.
+
+## Parked
+- AI Automation, AI Creative: upsells after client 1.

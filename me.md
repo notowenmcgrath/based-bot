@@ -1,0 +1,46 @@
+# Me
+Owen McGrath. McGrathAi (lowercase i), mcgrath-ai.com, owen@mcgrath-ai.com, (860) 978-4178. West Hartford, Connecticut.
+
+## What I sell, to whom
+Local SEO for owner-operated home service contractors in West Hartford and Greater Hartford, CT.
+- 497 USD/month: top 3 on Google Maps or page one of Google for one agreed main search within 90 days, and kept there. Area exclusive, month to month, no setup fee, cancel by email. Not there by day 90: I work free until it is.
+- Ads add-on: 497 USD one platform, 897 USD both.
+- Later upsells: websites, automations, AI mentorship.
+- Free 2-minute Google Maps check video (Loom). Booking page, 15 min: https://calendar.app.google/2S1YdJSCPEoQJDpSA
+- No paying clients yet. Goals: 1, then 5, then 10 clients. Money: 2,500 USD/month, then 8,333 USD/month.
+
+## Time zone, campus
+America/New_York (Eastern). Business campus (Business Mastery), all in since Tuesday 1 December 2026. Order: 30 Days To $10k/Month, then Business Masterclass, then the $10k+/month club. AI Automation and AI Creative parked until client 1.
+Campus chat link: unknown.
+
+## My week
+College student, no job. One class a day:
+- Monday, Wednesday 09:30-10:45. Tuesday, Thursday 12:30-13:45.
+- Wake 08:00. Two 2-hour McGrathAi blocks (timelapse each), 15 min break between, 1 hour gym no matter what.
+- Business hours on the site: Monday-Friday 08:00-18:00, Saturday 10:00-14:00, Sunday closed (Eastern).
+- Weekend: no fixed commitments besides those Saturday hours.
+- Family time is a high priority. Gym or run daily, 4+ gym days a week.
+
+## What comes back
+Daily: brief ~07:45, lead system (warm leads ~06:00, outreach drafts ~06:45, review ~07:20, nothing sent without my OK), 10 new leads, two work blocks, gym/run, a Business Mastery lesson, Shorts block after client work, posting (Education, Build, Personal) on Instagram, Facebook, LinkedIn. If a prospect replies: Maps check Loom within 24 hours, on camera, under 5 min.
+Twice a month: call Michael Troiani (evening).
+Weekly: Tyler on Meta Ads (parked).
+While Peyton is here (Monday 7 to Wednesday 16 December 2026): a recorded good talk, for AI analysis.
+
+## What I put off
+Outreach, building the business and brand, Real World lessons. I feel unorganised and overwhelmed when they slip. Also: picking a sport, first recorded talk with Peyton.
+
+## What I'm afraid to forget
+Daily steps toward learning and delivering the services. Outreach and finding customers. Getting into peak physical shape.
+
+## Tools
+Google Workspace (owen@mcgrath-ai.com), Gmail (personal + business), Google Calendar (personal owenmcgrathbackup@gmail.com + McGrathAi), Apple Calendar on MacBook Pro (often offline), The Real World, Google Business Profile, Search Console, Instagram (mcgrath.ai), Facebook, LinkedIn, Loom, FormSubmit, Cloudflare (site), Squarespace (domain). Grok bot ("Clanker", CFO) holds pricing and offer decisions; specialist sub-bots for Local SEO, SEO, Google Ads, AI SEO, Meta Ads. Zoho off since Tuesday 1 December 2026. n8n being dropped.
+
+## Connected
+Wanted: both Gmails and both Google Calendars, Apple Calendar. Connected in this tool: none yet (Saturday 5 December 2026). Read, draft only; I send myself.
+
+## My brief
+Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90 words): top thing, today's plan, top three, what needs me, what's new. Full brief on the Daily Brief page.
+
+## Campus advice
+None yet.

@@ -1,0 +1,31 @@
+# Tasks
+
+## Outcomes
+(proposed in first brief, not yet agreed)
+
+## A
+- [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (due Sunday 6 December 2026)
+- [admin] Finish social media marketing final PowerPoint (due Sunday 6 December 2026)
+- [admin] Present in class 09:30 (due Monday 7 December 2026)
+
+## B
+- [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
+- [First paying client] Send Batch 1 Day 5 follow-ups (due Monday 7 December 2026)
+- [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
+- [First paying client] Tell Billy no to bowling Friday 11 December, suggest another date (due Thursday 10 December 2026)
+- [First paying client] Find 10 new leads (daily)
+- [Real World coursework] Do today's 30 Days To $10k/Month lesson (daily)
+- [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
+
+## C
+- [Faceless YouTube Shorts channel] Write one sentence: what finished means for the channel
+- [admin] Pick a sport to try: needs a shortlist of 3
+- [admin] Call Michael Troiani (check Monday 7 December 2026)
+
+## D
+
+## W
+- [First paying client] Billy Allen: domain choice and photos, since Friday 4 December 2026 (check Tuesday 8 December 2026)
+- [First paying client] Prospects Batch 1 + 2: any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
+
+## Done

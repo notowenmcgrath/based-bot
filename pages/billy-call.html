@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillwater call sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a call sheet Owen fills in live while screen-sharing with Billy
+   IDEA the Stillwater deck turned into a job sheet with yellow write-in boxes
+   PICTURE the sheet itself: 13 numbered sections, live progress in the header
+   COLOUR navy #0F1F3D ground band, safety yellow #F5B800 accent, pale yellow #FFF3C4 boxes
+   TYPE Poppins throughout
+   LAYOUT navy header with progress + copy, sticky section strip, one column of sections, two columns inside where it fits */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1529);--ink:light-dark(#0F1F3D,#eef2f8);--soft:light-dark(#55607a,#a9b4c8);--navy:#0F1F3D;--y:#F5B800;--box:light-dark(#FFF3C4,#2a2614);--boxline:light-dark(#0F1F3D,#F5B800);--line:light-dark(#dfe3ea,#24314d);--card:light-dark(#ffffff,#111d36);--teal:#4FBDBA}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--navy);color:#fff;padding:28px max(5vw,16px) 24px}
+.top .in{max-width:1000px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.top h1{font-size:clamp(30px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;color:var(--y)}
+.top p{margin:6px 0 0;color:#cdd5e4}
+.prog{text-align:right}
+.prog b{font-size:40px;line-height:1;color:#fff}
+.bar{height:8px;background:#263556;border-radius:4px;margin:8px 0 12px;width:220px;max-width:100%}
+.bar i{display:block;height:100%;background:var(--y);border-radius:4px;width:0;transition:width .3s}
+.btn{font:600 15px Poppins,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--y);background:var(--y);color:var(--navy);cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,.chk:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.strip{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:8px max(5vw,16px)}
+.strip a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;margin-right:4px;border-radius:20px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;border:1px solid var(--line)}
+.strip a.full{background:var(--y);border-color:var(--y);color:var(--navy)}
+main{max-width:1000px;margin:auto;padding:8px max(5vw,16px) 60px}
+section{border-bottom:1px solid var(--line);padding:28px 0}
+.hd{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+.kick{color:var(--soft);font-size:14px;margin:0}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:2px 0 0}
+.n{color:var(--y);margin-right:8px}
+.pill{background:var(--navy);color:#fff;font-size:13px;padding:4px 12px;border-radius:6px;white-space:nowrap}
+:root[data-theme=dark] .pill{background:#263556}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px}
+.chk{display:flex;gap:10px;align-items:flex-start;min-height:36px;padding:6px 4px;cursor:pointer;border-radius:6px;user-select:none}
+.chk:hover{background:color-mix(in srgb,var(--y) 14%,transparent)}
+.chk .bx{flex:none;width:22px;height:22px;border:2px solid var(--ink);border-radius:4px;margin-top:1px;display:grid;place-items:center;font-size:15px;font-weight:700}
+.chk.on .bx{background:var(--y);border-color:var(--y);color:var(--navy)}
+.chk.on .bx::after{content:"✓"}
+.cross .chk.on{color:var(--soft);text-decoration:line-through}
+.cross .chk.on .bx{background:#c0392b;border-color:#c0392b;color:#fff}
+.cross .chk.on .bx::after{content:"✕"}
+.star{color:#d49b00;font-size:13px;margin-left:4px}
+.tag{background:var(--y);color:var(--navy);font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;margin-left:6px;white-space:nowrap}
+.col h3{font-size:15px;margin:0 0 6px}
+label.f{display:block;margin-bottom:14px}
+label.f span{display:inline-block;background:var(--y);color:var(--navy);font-size:13px;font-weight:600;padding:2px 10px;border-radius:4px 4px 0 0}
+label.f em{display:block;font-style:normal;font-size:13px;color:var(--soft);margin:2px 0 4px}
+textarea,input[type=text]{width:100%;font:16px/1.45 Poppins,sans-serif;color:var(--ink);background:var(--box);border:1.5px solid var(--boxline);border-radius:0 6px 6px 6px;padding:10px 12px;resize:vertical}
+textarea{min-height:84px}
+.note{font-size:14px;color:var(--soft);margin:10px 0 0}
+.call{background:color-mix(in srgb,var(--y) 18%,transparent);padding:10px 14px;border-radius:8px;font-size:14px;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{background:var(--navy);color:#fff;border-radius:10px;padding:16px}
+.stat b{display:block;font-size:30px;color:var(--y);line-height:1.1}
+.qr{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.qr img{width:150px;height:150px;background:#fff;padding:6px;border-radius:8px}
+a{color:inherit}
+.qa{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:start;margin-bottom:8px}
+.qa textarea{min-height:52px}
+.qa b{padding-top:12px;text-align:right;color:var(--soft)}
+.qh{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:14px;font-weight:600;margin-bottom:4px}
+.steps{display:grid;gap:10px;counter-reset:s}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.step b.k{flex:none;width:36px;height:36px;border-radius:50%;background:var(--y);color:var(--navy);display:grid;place-items:center}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.on{opacity:1}
+#out{display:none;margin-top:12px;min-height:200px;background:var(--card)}
+@media(max-width:720px){.g3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.grid,.top .in{grid-template-columns:minmax(0,1fr)}.prog{text-align:left}.acts{justify-content:flex-start}.g3{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.qa,.qh{grid-template-columns:22px minmax(0,1fr)}.qa textarea:last-child,.qh span:last-child{grid-column:2}.qh span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){.bar i,.toast{transition:none}}
+</style></head><body>
+<header class="top"><div class="in">
+<div><p style="margin:0 0 6px">Stillwater Construction Services LLC · working call with Billy · under 20 min</p>
+<h1>Stillwater: getting you live</h1>
+<p>Website + Google profile. Tick and type as you go; it saves in this browser.</p></div>
+<div class="prog"><b id="pc">0</b> <span>of <span id="pt">0</span> boxes filled</span>
+<div class="bar"><i id="pb"></i></div>
+<div class="acts"><button class="btn" id="copy">Copy all answers</button><button class="btn ghost" id="reset">Clear</button></div></div>
+</div></header>
+<nav class="strip" id="strip"></nav>
+<main id="m"></main>
+<div style="max-width:1000px;margin:auto;padding:0 max(5vw,16px) 60px"><textarea id="out" readonly aria-label="Answers to copy"></textarea></div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const QR="data:image/png;base64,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";
+const K="stillwater-billy-call-v1";
+let st={};
+try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+if(window.claude?.hot?.data)st=Object.assign(st,window.claude.hot.data);
+window.claude?.hot?.snapshot?.(()=>st);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chks=(id,items,cls="",stars=[])=>'<div class="'+cls+'">'+items.map((t,i)=>{const k=id+"_"+i;const lbl=typeof t==="string"?t:t[0];const tag=typeof t==="string"?"":'<span class="tag">'+t[1]+'</span>';return '<div class="chk'+(st[k]?' on':'')+'" role="checkbox" tabindex="0" aria-checked="'+(!!st[k])+'" data-k="'+k+'" data-l="'+esc(lbl)+'"><span class="bx"></span><span>'+esc(lbl)+(stars.includes(lbl)?'<span class="star" title="In your reviews">★</span>':'')+tag+'</span></div>'}).join("")+'</div>';
+const fld=(k,label,hint="",one=false)=>'<label class="f"><span>'+esc(label)+'</span>'+(hint?'<em>'+esc(hint)+'</em>':'')+(one?'<input type="text" id="'+k+'" data-k="'+k+'" data-l="'+esc(label)+'">':'<textarea id="'+k+'" data-k="'+k+'" data-l="'+esc(label)+'"></textarea>')+'</label>';
+const S=[
+{t:"Where we're at",k:"Start",m:"1 min",h:'<p style="margin:0 0 14px">Your new site is built and ready to look at. After today\'s answers, it goes live.</p><div class="stats"><div class="stat"><b>10</b>Home Depot reviews on the site</div><div class="stat"><b>Live</b>after today</div><div class="stat"><b>18 pages</b>built and ready to preview</div></div>'},
+{t:"Open your site on your phone",k:"Your website",m:"1 min",h:'<div class="grid"><div><div class="qr"><img src="'+QR+'" alt="QR code for the preview site"><div><p class="note" style="margin:0">Scan the code, or open:</p><a href="https://stillwater-preview.owen-93e.workers.dev">stillwater-preview.owen-93e.workers.dev</a></div></div><div class="col" style="margin-top:14px"><h3>Check:</h3>'+chks("s3c",["Phone number","Services","Towns","Reviews","Photos"])+'</div></div><div>'+fld("s3f","Anything wrong?")+'</div></div>'},
+{t:"Quick decisions",k:"Your website",m:"1 min",h:'<div class="grid"><div><div class="col"><h3>Lead the site with:</h3>'+chks("s4l",["Electrical","Construction"],"g3")+'</div><div class="col" style="margin-top:14px"><h3>Towns: tick to keep, leave blank to cut</h3>'+chks("s4t",["Middletown","East Hampton","Coventry","Colchester","Haddam","Durham","Canton","Wethersfield"],"g3")+'</div></div><div>'+fld("s4a","Towns to add")+fld("s4n","Notes")+'</div></div>'},
+{t:"Services: cross out what you don't do",k:"Your website",m:"2 min",h:'<p class="note" style="margin:0 0 10px">Click to cross out. <span class="star">★</span> = in your reviews.</p><div class="g3 cross">'+[["Lighting, fans, heat",["Ceiling fans","Bathroom fans","Kitchen fans","Lighting installation","Recessed and track lighting","Dimmers","Landscape lighting","LED lighting retrofits","Lighting design","Electric wall heaters","Spas","Swimming pools"]],["Wiring and repairs",["Electrical panel upgrades","Service upgrades","Generator installation","EV charger installation","Outlets and switches","Home rewiring","Residential wiring","Commercial wiring","Electrical troubleshooting","General electrical repairs","Emergency electrical repairs","Home safety inspections"]],["Circuits and building",["Dedicated appliance circuits","Air conditioner outlets","Smoke and CO detectors","Underground services","Garages","New homes","Home remodeling","Basement remodeling","Home additions","Kitchen remodeling","Bathroom remodeling","Decks"]]].map((g,i)=>'<div class="col"><h3>'+g[0]+'</h3>'+chks("s5_"+i,g[1],"",["Ceiling fans","Bathroom fans","Lighting installation","Recessed and track lighting","Electric wall heaters","Spas"])+'</div>').join("")+'</div><div style="margin-top:14px">'+fld("s5m","Missing anything?")+'</div>',x:"cross"},
+{t:"Categories: pick 5 or 6 that are true",k:"Google profile",m:"1 min",h:'<div class="grid"><div>'+chks("s6c",[["Electrician","Suggested main"],"Electrical installation service","Lighting contractor","Electric vehicle charging station contractor","General contractor (needs active HIC)","Construction company","Remodeler","Deck builder","Shed builder"])+'</div><div><p class="call" style="margin:0 0 14px">Pick only what\'s true.</p>'+fld("s6m","Main category","",true)+fld("s6o","Others to add")+'</div></div>'},
+{t:"Your domain name",k:"Your website",m:"2 min",h:'<div class="grid"><div><p style="margin:0 0 10px"><b>stillwaterconstructionservices.com</b> is owned by someone else and listed for sale.</p>'+chks("s7c",["Buy it back (price unknown)"])+'<h3 style="font-size:15px;margin:12px 0 4px">Or a free one:</h3>'+chks("s7f",["stillwaterconstructionct.com","stillwaterelectricct.com","stillwaterconstructionservicesct.com"])+'<p class="call">Registered in your name, your card.</p></div><div>'+fld("s7n","Name we picked","",true)+fld("s7p","Price or notes")+'</div></div>'},
+{t:"Google Business Profile",k:"Google profile",m:"3 min",h:'<div class="grid"><div>'+chks("s8c",["Sign in with your Gmail","Search Maps for old listings","Name: Stillwater Construction Services LLC","Service area, address hidden","Categories from section 5","Towns, hours, phone, website","Add owen@mcgrath-ai.com as Manager","Verify (can take longer than this call)"])+'</div><div>'+fld("s8g","Gmail used","",true)+fld("s8o","Old names, addresses, phones","e.g. Stillwater Electric")+fld("s8h","Hours + holiday hours")+fld("s8m","Message button","SMS, WhatsApp, Messenger or none",true)+fld("s8b","Booking partners to turn off")+fld("s8a","True attributes")+'</div></div><p class="note">Search Maps for duplicates using old names, old addresses and old phone numbers.</p>'},
+{t:"Fast answers and your listings sheet",k:"Google profile + listings",m:"2 min",h:'<div class="grid"><div class="col"><h3>OK to show?</h3>'+chks("s9c",["Phone (860) 992-2956","Email stillwaterelectric1@gmail.com","Home Depot reviews on the site","Use as a McGrathAi case study","Say “Master Electrician”"])+'<p class="call">Watch for email or phone codes from Bing, Apple, Yelp, Foursquare and Data Axle. Click them to confirm.</p></div><div class="col"><h3>Listings sheet (same everywhere)</h3>'+fld("s9n","Exact name","",true)+fld("s9a","Street address","Hidden on Google. Used by Bing, Apple, Yelp.",true)+fld("s9p","Phone","",true)+fld("s9w","Website","",true)+fld("s9h","Hours","",true)+fld("s9e","Free estimates? Callback time","",true)+fld("s9d","One-line description","",true)+'</div></div>'},
+{t:"Your top customer questions",k:"Website FAQ + Google posts",m:"2 min",h:'<div class="qh"><span></span><span>What customers ask</span><span>Your answer</span></div>'+Array.from({length:10},(_,i)=>'<div class="qa"><b>'+(i+1)+'</b><textarea aria-label="Question '+(i+1)+'" data-k="s10q'+i+'" data-l="Q'+(i+1)+'"></textarea><textarea aria-label="Answer '+(i+1)+'" data-k="s10a'+i+'" data-l="A'+(i+1)+'"></textarea></div>').join("")},
+{t:"Only you know this",k:"Record this part",m:"2 min",h:'<div class="grid">'+["What do you always check before a job?","What does the last guy usually get wrong?","What drives the price up?","Who isn\'t a good fit?","What do customers get wrong before they call?","Typical price ranges (your numbers only)"].map((q,i)=>fld("s11_"+i,(i+1)+". "+q)).join("")+'</div>'+fld("s11n","Notes while we record")+'<p class="note">Record Billy\'s own words. Price ranges come from him only; do not estimate.</p>'},
+{t:"Your homework",k:"Before launch, then every week",m:"1 min",h:'<div class="g3" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">'+[["Photos",["8 to 15 job photos, each with job + town","A photo of you","A short bio"]],["Paperwork",["Renew HIC.0660844 (inactive) if you do construction","LLC annual report, past due since 31 March 2026"]],["Reviews",["Ask every customer for a Google review","Ask them to name the job, the problem and the town","Never blast a list","Answer reviews within 48 hours"]],["Every week",["Job photos from your phone","Before and after shots","Your truck on the job"]]].map((g,i)=>'<div class="col"><h3>'+g[0]+'</h3>'+chks("s12_"+i,g[1])+'</div>').join("")+'</div>'},
+{t:"What's next",k:"Thanks, Billy",m:"1 min",h:'<div class="steps"><div class="step"><b class="k">1</b><div><b>I plug in your answers</b><br>Site and Google profile get today\'s answers.</div></div><div class="step"><b class="k">2</b><div><b>Launch</b><br>Site goes live on your domain.</div></div><div class="step"><b class="k">3</b><div><b>Review link</b><br>I send you a Google review link for past customers.</div></div></div>'}
+];
+const m=document.getElementById("m");
+m.innerHTML=S.map((s,i)=>'<section id="s'+(i+1)+'"><div class="hd"><div><p class="kick">'+esc(s.k)+'</p><h2><span class="n">'+(i+1)+'</span>'+esc(s.t)+'</h2></div><span class="pill">'+s.m+'</span></div>'+s.h+'</section>').join("");
+document.getElementById("strip").innerHTML=S.map((s,i)=>'<a href="#s'+(i+1)+'" title="'+esc(s.t)+'">'+(i+1)+'</a>').join("");
+const fields=[...m.querySelectorAll("textarea,input")];
+fields.forEach(f=>{f.value=st[f.dataset.k]||"";f.addEventListener("input",()=>{st[f.dataset.k]=f.value;save()})});
+function tog(c){const k=c.dataset.k;st[k]=!st[k];c.classList.toggle("on",st[k]);c.setAttribute("aria-checked",st[k]);save()}
+m.addEventListener("click",e=>{const c=e.target.closest(".chk");if(c)tog(c)});
+m.addEventListener("keydown",e=>{const c=e.target.closest(".chk");if(c&&(e.key===" "||e.key==="Enter")){e.preventDefault();tog(c)}});
+function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()}
+function prog(){const n=fields.filter(f=>f.value.trim()).length;document.getElementById("pc").textContent=n;document.getElementById("pt").textContent=fields.length;document.getElementById("pb").style.width=(100*n/fields.length)+"%";
+[...m.querySelectorAll("section")].forEach((sec,i)=>{const any=[...sec.querySelectorAll("textarea,input")].some(f=>f.value.trim())||[...sec.querySelectorAll(".chk.on")].length;document.querySelectorAll("#strip a")[i].classList.toggle("full",!!any)})}
+function text(){const out=["Stillwater call with Billy - answers ("+new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+")",""];
+[...m.querySelectorAll("section")].forEach((sec,i)=>{const L=[];const cross=sec.querySelector(".cross");
+const on=[...sec.querySelectorAll(".chk.on")].map(c=>c.dataset.l),off=[...sec.querySelectorAll(".chk:not(.on)")].map(c=>c.dataset.l);
+if(cross){if(on.length)L.push("Crossed out (doesn't do): "+on.join(", "))}else if(on.length)L.push("Ticked: "+on.join("; "));
+if(i===2&&on.length){const t=off.filter(x=>!["Electrical","Construction"].includes(x));if(t.length)L.push("Towns not ticked (cut?): "+t.join(", "))}
+sec.querySelectorAll("textarea,input").forEach(f=>{if(f.value.trim())L.push(f.dataset.l+": "+f.value.trim())});
+if(L.length){out.push((i+1)+". "+S[i].t);L.forEach(l=>out.push("- "+l));out.push("")}});
+return out.join("\n")}
+const toast=t=>{const e=document.getElementById("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)};
+document.getElementById("copy").addEventListener("click",async()=>{const t=text();const o=document.getElementById("out");o.value=t;try{await navigator.clipboard.writeText(t);toast("Copied. Paste it to the bot.")}catch(e){o.style.display="block";o.focus();o.select();toast("Select the text below and copy it.")}});
+let armed=false;document.getElementById("reset").addEventListener("click",e=>{if(!armed){armed=true;e.target.textContent="Click again to clear";setTimeout(()=>{armed=false;e.target.textContent="Clear"},3000);return}st={};save();fields.forEach(f=>f.value="");m.querySelectorAll(".chk.on").forEach(c=>{c.classList.remove("on");c.setAttribute("aria-checked","false")});armed=false;e.target.textContent="Clear";prog();toast("Cleared.")});
+prog();
+}
+</script></body></html>
