@@ -5,7 +5,7 @@ Owen McGrath. McGrathAi (lowercase i), mcgrath-ai.com, owen@mcgrath-ai.com, (860
 Local SEO for owner-operated home service contractors in West Hartford and Greater Hartford, CT.
 - 497 USD/month: top 3 on Google Maps or page one of Google for one agreed main search within 90 days, and kept there. Area exclusive, month to month, no setup fee, cancel by email. Not there by day 90: I work free until it is.
 - Ads add-on: 497 USD one platform, 897 USD both.
-- Later upsells: site rebuild (997 USD first 3, then 1,997 USD); automations, such as missed-call text back and an automatic review request after each job (price unknown). AI mentorship: kept for a different audience later, not offered to contractors.
+- Later upsells: site rebuild (997 USD first 3, then 1,997 USD), only when their site does not work or they have none; a working site is fixed inside the 497 USD; automations, such as missed-call text back and an automatic review request after each job (price unknown). AI mentorship: kept for a different audience later, not offered to contractors.
 - Free 2-minute Google Maps check video (Loom). Booking page, 15 min: https://calendar.app.google/2S1YdJSCPEoQJDpSA
 - No paying clients yet. Goals: 1, then 5, then 10 clients. Money: 2,500 USD/month, then 8,333 USD/month.
 
