@@ -11,7 +11,7 @@ Stands: Week 1 done Wednesday 2 December 2026, Week 2 done Thursday 3 December 2
 Next: today's 30 Days lesson (daily).
 
 ## 3. Website, mcgrath-ai.com
-Finished: ongoing. Keep it up to par (Saturday 5 December 2026: keep open). Live on Cloudflare with the 497 USD offer. Checked Saturday 5 December 2026: 23 pages in sitemap (services, 6 trade+town pages, privacy, terms), robots.txt OK, indexed on Google (Owen checked site: search), title/H1/FAQ/map in place, works on a phone. Rebuild offer not on it yet. Backup of the live site (29 files) saved to GitHub repo notowenmcgrath/mcgrath-ai.com (public) on Saturday 5 December 2026. It is the built site, not original source files.
+Finished: ongoing. Keep it up to par (Saturday 5 December 2026: keep open). Live on Cloudflare with the 497 USD offer. Checked Saturday 5 December 2026: 23 pages in sitemap (services, 6 trade+town pages, privacy, terms), robots.txt OK, indexed on Google (Owen checked site: search), title/H1/FAQ/map in place, works on a phone. Rebuild offer not on it yet. Audit of all pages: one H1 each, unique titles and descriptions, schema and FAQ on every service page, no images missing alt text. Email DNS correct: SPF Google, DKIM, DMARC p=none, MX Google. Backup of the live site (29 files) saved to GitHub repo notowenmcgrath/mcgrath-ai.com (public) on Saturday 5 December 2026. It is the built site, not original source files.
 Next: add the 997 USD site rebuild offer to mcgrath-ai.com.
 
 ## 4. Faceless YouTube Shorts channel
