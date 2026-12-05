@@ -7,7 +7,7 @@ Next: send Batch 2 Day 3 follow-ups (due Sunday 6 December 2026).
 
 ## 2. Real World coursework
 Finished: the full Business Mastery course list, starting with 30 Days To $10k/Month.
-Stands: Week 1 done Wednesday 2 December 2026, Week 2 done Thursday 3 December 2026.
+Stands: Week 1 done Wednesday 2 December 2026, Week 2 done Thursday 3 December 2026, Week 3 done (date unknown, by Saturday 5 December 2026). Week 4 in progress.
 Next: today's 30 Days lesson (daily).
 
 ## 3. Website, mcgrath-ai.com

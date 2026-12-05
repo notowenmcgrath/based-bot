@@ -4,7 +4,7 @@
 Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] All 20 prospects followed up (Day 3, 5, 7) and 10 new leads a day. First: L1.
 - [First paying client] Stillwater call done, Billy's site live on his domain. First: L4.
-- [Real World coursework] Week 3 of 30 Days To $10k/Month done. First: today's lesson.
+- [Real World coursework] Week 4 of 30 Days To $10k/Month done. First: notes on the Week 4 lessons.
 
 ## A
 - [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (due Sunday 6 December 2026)
