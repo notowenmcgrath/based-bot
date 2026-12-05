@@ -12,3 +12,4 @@
 - Saturday 5 December 2026: mcgrath-ai.com stays open as an ongoing project, kept up to par.
 - Saturday 5 December 2026: add a site rebuild offer (Grok bot's idea, Saturday 5 December 2026 00:54; not from Arno). Terms from the Grok bot: 997 USD one time for the first 3 rebuilds, then 1,997 USD. Includes a full site built to Arno's setup: service pages, area pages, links between them, like Billy's 18-page site. Delivery time: not set (Grok guessed about a week). Saturday 5 December 2026 17:10: kept, after weighing Arno's Step 4.
 - Saturday 5 December 2026: cold email scaling plan parked until next week.
+- Saturday 5 December 2026: automations upsell = narrow ones like missed-call text back and review request automation. AI mentorship kept for a different audience later, not for contractors.
