@@ -15,7 +15,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 5 follow-ups (due Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
-- [First paying client] Tell Billy no to bowling Friday 11 December, suggest another date (due Thursday 10 December 2026)
+- [First paying client] Decide the cold email scaling plan: needs the plan text from the Grok bot (check Monday 7 December 2026)
+- [Website, mcgrath-ai.com] Add the 997 USD site rebuild offer to mcgrath-ai.com: needs what's included and the delivery time
 - [First paying client] Find 10 new leads (daily)
 - [Real World coursework] Do today's 30 Days To $10k/Month lesson (daily)
 - [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
@@ -32,3 +33,4 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1 + 2: any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Told Billy no to bowling Friday 11 December (texted, Saturday 5 December 2026)

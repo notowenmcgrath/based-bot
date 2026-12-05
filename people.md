@@ -5,8 +5,8 @@ Project: 1. Free Local SEO case study: website + Google Business Profile. No mon
 Agreed: he said yes Friday 4 December 2026.
 Stands: site built (preview stillwater-preview.owen-93e.workers.dev), call sheet ready. Waiting on him: domain choice, photos, the call. He is waiting on me: finish the site, go through the call.
 Public contact (OK to show not yet confirmed): (860) 992-2956, stillwaterelectric1@gmail.com. HIC.0660844 inactive. LLC annual report past due since Tuesday 31 March 2026.
-Last contact: Friday 4 December 2026.
-Next: set the call. Also: decline bowling Friday 11 December 2026 (I'm in NYC), suggest another date.
+Last contact: Saturday 5 December 2026 (I texted: no bowling Friday 11 December, I'm in NYC). New bowling date: unknown.
+Next: set the call.
 
 ## Prospects, Batch 1 (10) and Batch 2 (10)
 Project: 1. First-touch emails from owen@mcgrath-ai.com, Thursday 3 and Friday 4 December 2026. No replies as of Saturday 5 December 2026.

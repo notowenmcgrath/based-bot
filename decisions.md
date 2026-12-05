@@ -9,6 +9,6 @@
 - Friday 4 December 2026: business hours Monday-Friday 08:00-18:00, Saturday 10:00-14:00, Sunday closed.
 - Saturday 5 December 2026: Bot moved to Claude Code for now (Grok tokens ran out); handover back to Grok on request.
 
-## Open, not decided
-- Cold email scaling plan.
-- 997 USD site rebuild offer (idea from the Grok bot).
+- Saturday 5 December 2026: mcgrath-ai.com stays open as an ongoing project, kept up to par.
+- Saturday 5 December 2026: add a 997 USD site rebuild offer. Terms (what's included, delivery time): unknown.
+- Saturday 5 December 2026: cold email scaling plan parked until next week.
