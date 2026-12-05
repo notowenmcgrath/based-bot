@@ -20,6 +20,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Decide the cold email scaling plan: needs the plan text from the Grok bot (check Monday 7 December 2026)
 - [Website, mcgrath-ai.com] Check the SPF record for mcgrath-ai.com in Cloudflare DNS: Zoho says it has discrepancies, which can send outreach to spam
+- [Website, mcgrath-ai.com] Delete the old site in Netlify (Site configuration > Delete site): backup is in GitHub
 - [Website, mcgrath-ai.com] Set the delivery time for the site rebuild offer (Grok guessed about a week)
 - [Website, mcgrath-ai.com] Add the site rebuild offer (997 USD first 3, then 1,997 USD) to mcgrath-ai.com: needs the delivery time
 - [First paying client] Find 10 new leads (daily)
