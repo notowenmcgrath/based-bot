@@ -18,7 +18,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Batch 3 Day 3 follow-ups (due Tuesday 8 December 2026)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Decide the cold email scaling plan: needs the plan text from the Grok bot (check Monday 7 December 2026)
-- [Website, mcgrath-ai.com] Add the site rebuild offer (997 USD first 3, then 1,997 USD) to mcgrath-ai.com: needs a delivery time
+- [Website, mcgrath-ai.com] Set the delivery time for the site rebuild offer (Grok guessed about a week)
+- [Website, mcgrath-ai.com] Add the site rebuild offer (997 USD first 3, then 1,997 USD) to mcgrath-ai.com: needs the delivery time
 - [First paying client] Find 10 new leads (daily)
 - [Real World coursework] Do today's 30 Days To $10k/Month lesson (daily)
 - [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
