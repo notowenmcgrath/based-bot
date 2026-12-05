@@ -16,6 +16,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Batch 1 Day 5 follow-ups (due Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
 - [First paying client] Send Batch 3 Day 3 follow-ups (due Tuesday 8 December 2026)
+- [First paying client] Write 5 simple qualifying questions for the 15-minute Maps check call (from Arno Week 4)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Decide the cold email scaling plan: needs the plan text from the Grok bot (check Monday 7 December 2026)
 - [Website, mcgrath-ai.com] Set the delivery time for the site rebuild offer (Grok guessed about a week)
