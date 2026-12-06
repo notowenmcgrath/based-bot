@@ -8,8 +8,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 
 ## A
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
-- [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (due Sunday 6 December 2026)
-- [admin] Finish social media marketing final PowerPoint (due Sunday 6 December 2026)
+- [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (from Monday 7 December 2026)
+- [admin] Finish social media marketing final PowerPoint before class 09:30 (from Monday 7 December 2026; class is Monday 7 December 09:30)
 - [admin] Present in class 09:30 (due Monday 7 December 2026)
 
 ## B
@@ -22,7 +22,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Write 5 simple qualifying questions for the 15-minute Maps check call (from Arno Week 4)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Cold email setup, block 1: pick 2 sending domains (options: getmcgrath-ai.com, trymcgrath-ai.com, usemcgrathai.com, mcgrathaihq.com), buy them in Cloudflare, add them to Workspace (check Monday 7 December 2026)
-- [First paying client] Cold email setup: confirm Instantly Growth price (47 USD a month, 37.60 USD on annual, as listed Sunday 6 December 2026) before buying (check Monday 7 December 2026)
+- [First paying client] Cold email setup: confirm Instantly Growth price (47 USD a month, 37.60 USD on annual, as listed Saturday 5 December 2026) before buying (check Monday 7 December 2026)
 - [First paying client] Cold email setup: once domains are bought, set up 4 inboxes (2 per domain) in Google Workspace with SPF, DKIM, DMARC and start warmup (2 to 3 weeks)
 - [Website, mcgrath-ai.com] Ask Billy for an honest Google review of McGrathAi once his site is live (your profile has 0 reviews)
 - [Website, mcgrath-ai.com] Add 3 real photos to your Google profile: you, your logo, a screenshot of Billy's site
@@ -48,7 +48,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
-- [First paying client] Workspace plan told: Business Starter (Sunday 6 December 2026)
+- [First paying client] Workspace plan told: Business Starter (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Sent screenshots of Google search and the Google profile (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] SPF checked: correct for Google Workspace; DKIM and DMARC set; Zoho warning harmless (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Disabled the old Netlify site (Saturday 5 December 2026)

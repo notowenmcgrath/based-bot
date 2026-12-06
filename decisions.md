@@ -19,5 +19,6 @@
 
 ## Open, not decided
 - Quo (formerly OpenPhone) for missed-call text-back: about 15-19 USD/month + 10DLC registration about 19.50 USD once and 1.50-3 USD/month. Needs a privacy policy and SMS terms on the site. Research only, not confirmed (Saturday 5 December 2026).
-- Sunday 6 December 2026: cold email scaling plan unparked. Budget: about 2,000 USD total; about 700 USD for reach and proof (cold email setup about 150 USD a month, calling number about 20 USD a month, leave-behinds about 50 USD, rank tracker about 40 USD a month), about 1,300 USD held for ads after client 1, proof and a known close rate. Prices are estimates, not checked. Nothing bought without my yes.
-- Sunday 6 December 2026: cold email done lean: 2 domains, 4 inboxes, Instantly Growth, leads from Google Maps by hand. About 80 USD a month plus about 22 USD a year for domains (estimate).
+- Saturday 5 December 2026: cold email scaling plan unparked. Budget: about 2,000 USD total; about 700 USD for reach and proof (cold email setup about 150 USD a month, calling number about 20 USD a month, leave-behinds about 50 USD, rank tracker about 40 USD a month), about 1,300 USD held for ads after client 1, proof and a known close rate. Prices are estimates, not checked. Nothing bought without my yes.
+- Saturday 5 December 2026: cold email done lean: 2 domains, 4 inboxes, Instantly Growth, leads from Google Maps by hand. About 80 USD a month plus about 22 USD a year for domains (estimate).
+- Saturday 5 December 2026: Sundays are for God and outdoor time. No business tasks on Sunday.

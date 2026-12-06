@@ -52,3 +52,12 @@ Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90
 - Arno, Week 4, qualifying: everything is about qualifying. Open with how things are going. Let them answer, don't interrupt. If the answers are vague, simplify the question. Gather info to check the match and to use when you sell later.
 - Arno, Google Ads SOP (version Tuesday 1 December 2026, updated every Tuesday): Search campaigns for local lead clients only. Search first; tracking tested before any spend (Google tag, form to thank-you page, calls from 60 seconds, test conversion or no launch). Lead value = customer value x close rate = ceiling cost per lead. Minimum daily budget = 10 clicks x high top-of-page bid; can't afford it: shrink the area, never the intent. One campaign per service, exact + phrase keywords, no broad, AI Max off, Presence location, Search partners and Display off, shared negative list day one. Maximize clicks until 30 conversions in 30 days. First 60-90 days are learning. Client account: max 3 manager accounts. Appointments booked goal never for healthcare.
 - Arno, Meta Ads SOP (version Thursday 3 December 2026, updated every Thursday): the creative is the targeting. Fix in order: tracking (Pixel + Conversions API), signal (optimise for a qualified lead or booked call, qualifying question in the form), settings (Leads objective, one campaign budget), structure (one campaign per offer, one broad ad set), ads (owner on camera, ten-ad set, mix static and video). About 50 results a week per ad set to settle; below that judge on 14 days. Instant form only if leads are called back within hours, else a page ending in a booking. Break down 30 days of leads by age, gender, platform, placement. Cut an ad that spent the target cost per lead once without a lead. Judge on cost per qualified lead.
+
+## Cold email notes (general practice, not Arno; Saturday 5 December 2026)
+- Warm up 14 to 21 days before cold sends; start about 5 a day per inbox, build to 30.
+- Redirect the sending domains to mcgrath-ai.com. Real name on every inbox, no info@ or sales@.
+- Plain text, no links or images in email 1, under about 80 words: one fact (their Maps rank), one offer (free check), one easy question.
+- Follow-ups: short replies in the same thread, each with one new fact, 3 to 4 at most.
+- Opt-out line and business address in every email (CAN-SPAM).
+- Watch reply rate (aim above 2%) and bounce rate (under 2%). Verify addresses before sending.
+- A reply's goal is a 15-minute call to qualify, not a sale.
