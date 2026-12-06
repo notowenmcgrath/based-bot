@@ -43,3 +43,9 @@ td.n{text-align:right}
 .rise{animation:rise .6s ease-out both}
 .d2{animation-delay:.2s}.d3{animation-delay:.4s}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.shot{width:258px;height:560px;object-fit:contain;border-radius:16px;background:#0B1322}
+.shots{display:flex;gap:24px;align-items:flex-start}
+section.withfoot{padding:128px 128px 160px}
+section.paper .foot{color:#6B6455}
+.paper td.hi{font-weight:600;color:#0369A1}
+.stat small{font-size:24px;color:#8796AD;margin-left:12px}
