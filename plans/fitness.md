@@ -9,18 +9,18 @@ Height and age not in my files, so calories are an estimate: adjust by the scale
 - Steps: 8,000 to 10,000 a day. Sleep: 7 to 9 hours.
 - Weigh every morning, track the weekly average. Losing under 0.5 lb a week for 2 weeks: cut 150 to 200 calories. Over 1.5 lb a week: add 150 to 200.
 
-## Week (Monday to Saturday, Sunday off)
-- Monday, Push (chest focus): incline dumbbell press 4x6-10, flat bench 3x6-10, cable fly 3x12-15, overhead press 3x8-10, lateral raise 3x15, triceps pushdown 3x12. Abs.
-- Tuesday, Lower + athletic: box jumps 4x3, squat 4x5-8, Romanian deadlift 3x8, walking lunge 3x10 each, calf raise 3x15. Sprints 6x40 yd.
-- Wednesday, Pull: pull-ups 4x6-10, barbell row 3x8, lat pulldown 3x10-12, face pull 3x15, barbell curl 3x8-10, hammer curl 3x12. Abs.
-- Thursday, Conditioning + core: 20 to 30 min intervals (bike, rower or hill sprints), loaded carries 4x40 yd, hanging leg raise 3x12, plank 3x45 s.
-- Friday, Upper (arms + chest): dip 3x8-12, incline press 3x8-10, chin-up 3x8, close-grip bench 3x8, incline dumbbell curl 3x12, overhead triceps extension 3x12. Abs.
-- Saturday (optional), Lower + athletic: broad jumps 4x3, trap bar deadlift 4x5, Bulgarian split squat 3x8 each, leg curl 3x12, sled push or hill sprints.
-- Abs 3 days: cable crunch 3x12, hanging leg raise 3x10-15, Pallof press 3x12 each side.
+## Week (Owen's own routine, run for a couple of months; changes marked +)
+- Monday, Upper A heavy: Smith bench 4x4-6, pull-ups 4x5-8, incline DB press 3x6-8, chest-supported row 3x6-8, seated DB shoulder press 2x6-8, DB lateral raise 2x12-20, shrugs 3x8-12, DB curl 2x8-12, + triceps pushdown 3x10-12. Optional push-ups 2 sets. Basketball: yes.
+- Tuesday, Lower A heavy: Smith or hack squat 4x4-6, RDL 3x5-8, leg press 3x6-10, walking lunges 2x8-10 each, seated leg curl 2x8-12, calf raise 3x8-15, hanging knee raise 3x8-15, 10 min incline walk. Basketball: no hard games.
+- Wednesday (optional) + Arms + Chest, 30-40 min: cable fly 3x12-15, incline DB curl 3x10-12, cable curl 2x12-15, skull crusher or dips 3x8-12, pushdown 2x15, cable crunch 3x12.
+- Thursday, Upper B: pull-ups 4x6-10, dips 3x6-10, incline DB bench 3x8-10, single-arm DB row 2x8-12, seated cable row 3x8-12, rear delt fly 3x12-20, hammer curl 2x8-12, reverse curl 2x10-15, dead hang 2x max, + overhead cable triceps extension 3x10-15. Basketball: yes.
+- Friday or Saturday, Lower B athletic: + box or broad jumps 3x3 first, Bulgarian split squat 3x6-10 each, Smith hip thrust 3x6-10, seated leg curl 3x8-12, leg press 2x10-15, leg extension 2x10-15, calf raise 3x12-20, cable crunch 3x10-15, DB farmer hold 2-3x30-60 s.
+- Arms + Chest day can go Saturday instead if Lower B is Friday. Sunday off.
+- Basketball days: most carbs before and after playing.
 
 ## Rules
 - Progressive overload: add a rep or a little weight each week; stop 1 to 2 reps short of failure.
-- Arms and chest get about 12 to 16 hard sets a week each; everything else about 10.
+- Arms about 12 sets a week each, chest about 16. Hold your Smith bench, squat and RDL weights; if they drop fast, add about 150 calories.
 - Keep lifting heavy while cutting: that is what keeps the muscle.
 - Deload every 6th week: same exercises, half the sets.
 - Check in every 4 weeks: weight average, arm and waist measurements, photos.
