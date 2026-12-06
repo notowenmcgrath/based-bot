@@ -13,7 +13,6 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Present in class 09:30 (due Monday 7 December 2026)
 
 ## B
-- [First paying client] Tell me which Google Workspace plan you're on (Business Starter or Standard): decides if Google sends booking reminders itself
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
 - [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
@@ -49,6 +48,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Workspace plan told: Business Starter (Sunday 6 December 2026)
 - [Website, mcgrath-ai.com] Sent screenshots of Google search and the Google profile (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] SPF checked: correct for Google Workspace; DKIM and DMARC set; Zoho warning harmless (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Disabled the old Netlify site (Saturday 5 December 2026)
