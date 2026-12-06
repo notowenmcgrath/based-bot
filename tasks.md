@@ -12,6 +12,9 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Present in class 09:30 (due Monday 7 December 2026)
 
 ## B
+- [First paying client] Tell me which Google Workspace plan you're on (Business Starter or Standard): decides if Google sends booking reminders itself
+- [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
+- [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 5 follow-ups (due Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
