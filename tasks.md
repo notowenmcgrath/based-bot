@@ -7,7 +7,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Real World coursework] Week 4 of 30 Days To $10k/Month done. First: notes on the Week 4 lessons.
 
 ## A
-- [First paying client] Ask Billy if it's OK to name Stillwater on your site as a case study, before the Owen McGrath page goes live with it
+- [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (due Sunday 6 December 2026)
 - [admin] Finish social media marketing final PowerPoint (due Sunday 6 December 2026)
 - [admin] Present in class 09:30 (due Monday 7 December 2026)
