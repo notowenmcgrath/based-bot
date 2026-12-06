@@ -21,7 +21,7 @@ Next: unknown.
 
 ## 5. Fitness
 Done when: 175 lb (from 195 lb on Saturday 5 December 2026), with more muscle in arms and chest, abs and legs kept up. Plan: plans/fitness.md (Owen's own upper/lower routine plus arm, triceps and jump changes). Pace 0.75 to 1 lb a week, about May or June 2027.
-Next: weigh in and start week 1 (Monday 7 December 2026).
+Next: week 1 of plans/13-weeks.md (Monday 7 December 2026); checkpoint end of week 13, Sunday 7 March 2027.
 
 ## Parked
 - AI Automation, AI Creative: upsells after client 1.
