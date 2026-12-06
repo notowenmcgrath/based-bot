@@ -24,3 +24,13 @@ Height 5 ft 10 in. Age not in my files (changes the estimate by only about 5 cal
 - Keep lifting heavy while cutting: that is what keeps the muscle.
 - Deload every 6th week: same exercises, half the sets.
 - Check in every 4 weeks: weight average, arm and waist measurements, photos.
+
+## Timeline
+- 175 lb around May or June 2027 (20 to 26 weeks). Then about 6 months at maintenance or a slow gain (+0.25 lb a week) to add arm and chest size.
+
+## Daily eating (about 2,500 calories, about 190 g protein; Chipotle figures from memory, check the Chipotle nutrition calculator)
+- Morning: coffee (black or a splash of milk) + shake, 2 scoops in milk + banana: about 500 cal, 55 g protein.
+- Lunch: Chipotle bowl: double chicken, white rice, black beans, fajita veggies, salsa, lettuce, cheese. Skip chips, queso, sour cream: about 850 cal, 80 g protein.
+- Dinner (the planned meal, cook 3 to 4 at once): 6 to 8 oz chicken, lean ground beef or turkey + 1 to 1.5 cups rice or potatoes + a vegetable: about 700 cal, 50 to 60 g protein.
+- Snack if hungry or after basketball: Greek yogurt or cottage cheese + fruit: about 250 cal, 20 to 25 g protein.
+- Rules: water all day, no liquid sugar (sweet coffee drinks, soda), alcohol rarely. Most carbs around training and basketball.
