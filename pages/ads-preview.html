@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>McGrathAi ad mock-ups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a pitch-board of draft ads for Owen's own business
+   IDEA an ad proof sheet: each ad shown as it would appear on a phone, with the copy and targeting beside it
+   PICTURE the two phone-sized ad previews, Google search and Meta feed, side by side
+   COLOUR McGrathAi forest green #0F5C2E leads, near-black ink, off-white ground, one amber note colour
+   TYPE Plus Jakarta Sans headings (the site's own) + Inter text
+   LAYOUT title + two previews across the top; below, copy, targeting and costs in two columns; stacks on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#fafbf9,#0d1310);--ink:light-dark(#111512,#e9efea);--soft:light-dark(#5d675f,#9fa9a2);--g:light-dark(#0F5C2E,#5fbf83);--card:light-dark(#fff,#152019);--line:light-dark(#d9e6db,#25352b);--amb:light-dark(#8a5a00,#f0b54a);--gl:light-dark(#1a0dab,#8ab4f8);--gurl:light-dark(#202124,#dadce0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:auto;padding:28px max(4vw,16px) 60px}
+h1{font:800 clamp(30px,4.4vw,44px)/1.05 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+h2{font:700 22px/1.2 "Plus Jakarta Sans",sans-serif;margin:0 0 10px}
+h3{font:700 16px/1.3 "Plus Jakarta Sans",sans-serif;margin:16px 0 6px}
+.lead{color:var(--soft);max-width:68ch;margin:0 0 22px}
+.mark{display:inline-block;font-size:13px;color:var(--amb);border:1px solid currentColor;border-radius:6px;padding:2px 8px;margin-bottom:12px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.stage{background:var(--g);border-radius:18px;padding:22px;display:flex;justify-content:center}
+.phone{width:100%;max-width:360px;background:light-dark(#fff,#1f1f1f);color:light-dark(#202124,#e8eaed);border-radius:22px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.lbl{color:#fff;font:600 14px Inter;margin:0 0 10px;text-align:center}
+.sbar{border:1px solid light-dark(#dfe1e5,#5f6368);border-radius:22px;padding:9px 14px;font-size:15px;margin-bottom:14px}
+.spon{font-weight:700;font-size:13px;margin-bottom:6px}
+.site{display:flex;gap:8px;align-items:center;font-size:13px}
+.fav{width:26px;height:26px;border-radius:50%;background:#fafbf9;display:grid;place-items:center;border:1px solid #d9e6db;flex:none}
+.fav svg{width:18px;height:18px}
+.gh{color:var(--gl);font-size:19px;line-height:1.3;margin:8px 0 4px}
+.gd{font-size:14px;line-height:1.45}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:10px;font-size:14px;color:var(--gl)}
+.call{margin-top:12px;border:1px solid light-dark(#dadce0,#5f6368);border-radius:18px;padding:8px;text-align:center;font-size:14px;color:var(--gl)}
+.org{opacity:.45;margin-top:16px;font-size:13px}
+.mhead{display:flex;gap:10px;align-items:center;font-size:14px}
+.mhead b{display:block}.mhead small{opacity:.7}
+.mtext{font-size:14px;margin:10px 0}
+.creative{aspect-ratio:1/1;border-radius:6px;background:#0F5C2E;color:#fff;padding:18px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.creative .big{font:800 30px/1.05 "Plus Jakarta Sans",sans-serif}
+.creative .pack{background:#fff;color:#111512;border-radius:8px;padding:8px 10px;font-size:13px;display:grid;gap:5px}
+.pack div{display:flex;justify-content:space-between;gap:8px}
+.pack .you{background:#fff4d6;margin:-2px -6px;padding:2px 6px;border-radius:4px;font-weight:600}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:light-dark(#f0f2f5,#2a2a2a);margin:0 -16px -16px;padding:10px 16px;border-radius:0 0 22px 22px;font-size:13px}
+.mfoot b{display:block;font-size:14px}
+.btnm{background:light-dark(#e4e6eb,#3a3b3c);border-radius:6px;padding:8px 12px;font-weight:600;white-space:nowrap}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:14px;background:color-mix(in srgb,var(--g) 12%,transparent);border-radius:14px;padding:3px 10px}
+.chip.no{background:transparent;border:1px solid var(--line);color:var(--soft);text-decoration:line-through}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.note{color:var(--amb);font-size:14px}
+.tabs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.tabs button{font:600 14px Inter;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
+.tabs button.on{background:#fff;color:#0F5C2E}
+.tabs button:focus-visible{outline:3px solid #f0b54a;outline-offset:2px}
+@media(max-width:760px){.duo,.grid2{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><div class="wrap">
+<span class="mark">Mock-up only. Not live, not approved, nothing spent.</span>
+<h1>What McGrathAi ads could look like</h1>
+<p class="lead">Two drafts built from your live offer: a Google search ad for contractors already looking for help, and a Meta feed ad that shows a contractor where they rank. Every claim is one your site already makes. No reviews or results are shown, because you have none yet.</p>
+<svg width="0" height="0" style="position:absolute"><symbol id="logo" viewBox="-6 -2 132 124"><path d="M6 111 Q60 97 114 111" fill="none" stroke="#0F5C2E" stroke-width="3" stroke-linecap="round"/><path d="M16 102 V44 L60 84 L104 44 V102" fill="none" stroke="#111512" stroke-width="15" stroke-linejoin="bevel"/><path d="M2 40 L60 6 L118 40" fill="none" stroke="#0F5C2E" stroke-width="9"/><rect x="88" y="8" width="12" height="20" fill="#0F5C2E"/><g fill="#0F5C2E"><rect x="47" y="33" width="11" height="11"/><rect x="62" y="33" width="11" height="11"/><rect x="47" y="48" width="11" height="11"/><rect x="62" y="48" width="11" height="11"/></g></symbol></svg>
+<div class="duo">
+<div class="stage"><div style="width:100%;max-width:360px">
+<p class="lbl">Google search, on a phone</p>
+<div class="tabs" id="gt"><button class="on" data-i="0">Version A</button><button data-i="1">Version B</button><button data-i="2">Version C</button></div>
+<div class="phone">
+<div class="sbar" id="gq">roofer marketing west hartford</div>
+<div class="spon">Sponsored</div>
+<div class="site"><span class="fav"><svg><use href="#logo"/></svg></span><span><b>McGrathAi</b><br>mcgrath-ai.com</span></div>
+<div class="gh" id="gh"></div>
+<div class="gd" id="gd"></div>
+<div class="links"><span>Free 2-Minute Maps Check</span><span>What It Costs</span><span>Towns I Serve</span><span>About Owen</span></div>
+<div class="call">Call (860) 978-4178</div>
+<div class="org">Organic results below…</div>
+</div></div></div>
+<div class="stage"><div style="width:100%;max-width:360px">
+<p class="lbl">Facebook / Instagram feed</p>
+<div class="tabs" id="mt"><button class="on" data-i="0">Maps check</button><button data-i="1">One per town</button></div>
+<div class="phone">
+<div class="mhead"><span class="fav"><svg><use href="#logo"/></svg></span><span><b>McGrathAi</b><small>Sponsored</small></span></div>
+<div class="mtext" id="mtext"></div>
+<div class="creative" id="mcr"></div>
+<div class="mfoot"><span><small>mcgrath-ai.com</small><b id="mhl"></b></span><span class="btnm" id="mcta"></span></div>
+</div></div></div>
+</div>
+<div class="grid2">
+<div class="panel"><h2>Google: who sees it</h2>
+<p style="margin:0 0 8px">Contractors searching for help getting found. Small volume, high intent.</p>
+<h3>Keywords (phrase match)</h3>
+<div class="chips"><span class="chip">contractor seo west hartford</span><span class="chip">local seo hartford ct</span><span class="chip">google maps marketing for contractors</span><span class="chip">roofer marketing ct</span><span class="chip">hvac marketing connecticut</span><span class="chip">google business profile help</span><span class="chip">get more reviews contractor</span></div>
+<h3>Blocked (negative) keywords</h3>
+<div class="chips"><span class="chip no">jobs</span><span class="chip no">course</span><span class="chip no">free tool</span><span class="chip no">salary</span><span class="chip no">diy</span><span class="chip no">near me hiring</span></div>
+<h3>Area</h3><p style="margin:0">Hartford County, plus the trade-and-town pages you already have: West Hartford, New Britain, Glastonbury, Manchester, Windsor, Simsbury.</p>
+<h3>Sends people to</h3><p style="margin:0">The matching trade-and-town page (roofer searches go to the roofing page), with the free Maps check form on it.</p>
+</div>
+<div class="panel"><h2>Meta: who sees it</h2>
+<p style="margin:0 0 8px">Contractors who aren't searching yet. Bigger reach, colder, and the ad has to start the conversation.</p>
+<h3>Audience</h3>
+<ul><li>Location: about 25 miles around West Hartford</li><li>Small business owners and page admins</li><li>Interests: roofing, HVAC, plumbing, landscaping, home improvement trades</li><li>Your own list later: past prospects, Maps check requests</li></ul>
+<h3>Form</h3><p style="margin:0">An instant form inside Facebook with the same fields as your site: name, business, town and trade, phone or email.</p>
+<h3>Format</h3><p style="margin:0">Square image to start. A 20-second phone video of you running a real Maps search usually beats any graphic.</p>
+</div>
+</div>
+<div class="grid2">
+<div class="panel"><h2>What it would cost</h2>
+<table><tr><th>Item</th><th>From your files</th></tr>
+<tr><td>Your own ad budget</td><td>Not set. I don't know it.</td></tr>
+<tr><td>What you tell clients</td><td>At least 1,500 USD a month per platform in ad spend, paid to Google or Meta</td></tr>
+<tr><td>Google offer on your profile</td><td>500 USD in ad credit when you spend 500 USD, new advertisers only (from your screenshot)</td></tr>
+<tr><td>Cost per click or lead</td><td>Unknown until it runs. I won't guess.</td></tr></table>
+<p class="note">One client at 497 USD a month pays for about a month of a small test.</p>
+</div>
+<div class="panel"><h2>Before you run any of this</h2>
+<ul><li>Decide a test budget and a stop date.</li><li>Set up conversion tracking on the Maps check form first, or you won't know what worked.</li><li>Run Google before Meta: those searchers already want help.</li><li>Your profile has 0 reviews. Ads send people to look you up, so get Billy's review first.</li><li>You sell ads management. Your own campaigns become your proof, so keep the numbers.</li></ul>
+</div>
+</div>
+</div>
+<script>
+{
+const G=[
+ {q:"roofer marketing west hartford",h:"West Hartford Roofer SEO | Top 3 on Maps in 90 Days",d:"One trade per town. 497 USD a month, no setup fee, cancel by email."},
+ {q:"contractor seo hartford ct",h:"Contractors: Get in the Top 3 | Google Maps Local SEO",d:"I fix your Google profile, listings, reviews and site. Not there by day 90? I keep working."},
+ {q:"google business profile help ct",h:"Free 2-Minute Maps Check | See Who Ranks Above You",d:"Local SEO for Hartford-area contractors. Your main search, agreed in writing."}];
+const M=[
+ {t:"Homeowners in your town pick from the top 3 on Google Maps. If you're not there, they never call. I'll check where you rank, free, in 2 minutes.",big:"Where do you rank on Google Maps?",hl:"Free 2-minute Maps check",cta:"Get Quote",pack:true},
+ {t:"I take one contractor per trade per town. Once your town is taken, it's taken. West Hartford, Glastonbury, Manchester, Windsor, Simsbury, New Britain.",big:"One roofer per town.",hl:"Top 3 on Maps in 90 days",cta:"Learn more",pack:false}];
+const $=id=>document.getElementById(id);
+function g(i){const a=G[i];$("gq").textContent=a.q;$("gh").textContent=a.h;$("gd").textContent=a.d}
+function m(i){const a=M[i];$("mtext").textContent=a.t;$("mhl").textContent=a.hl;$("mcta").textContent=a.cta;
+ $("mcr").innerHTML='<div class="big">'+a.big+'</div>'+(a.pack?'<div class="pack"><div><span>1. Example Roofing A</span><span>4.8 ★</span></div><div><span>2. Example Roofing B</span><span>4.6 ★</span></div><div><span>3. Example Roofing C</span><span>4.5 ★</span></div><div class="you"><span>14. You?</span><span></span></div></div>':'<div style="font-size:15px">Local SEO for home service contractors<br><b>497 USD a month · no setup fee</b></div>')+'<div style="font-size:12px;opacity:.85">Example listing, not real rankings</div>'}
+function tabs(id,f){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));f(+b.dataset.i)})}
+tabs("gt",g);tabs("mt",m);g(0);m(0);
+}
+</script></body></html>
