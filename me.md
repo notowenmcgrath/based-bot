@@ -1,5 +1,5 @@
 # Me
-Owen McGrath. Background (site): 2+ years customer development at Power Home Remodeling, 300+ estimates set. McGrathAi (lowercase i), mcgrath-ai.com, owen@mcgrath-ai.com, (860) 978-4178. West Hartford, Connecticut.
+Owen McGrath. Background (site): customer development at Power Home Remodeling May 2024 to August 2026, 300+ estimates set, about 3.5 million USD associated volume. Eagle Scout, associate degree in communications. McGrathAi (lowercase i), mcgrath-ai.com, owen@mcgrath-ai.com, (860) 978-4178. West Hartford, Connecticut.
 
 ## What I sell, to whom
 Local SEO for owner-operated home service contractors in West Hartford and Greater Hartford, CT.
