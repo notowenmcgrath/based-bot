@@ -36,6 +36,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
 - [First paying client] Paste or point me to each of Arno's SOPs so I save them as skills in the repo (check Monday 7 December 2026)
 - [Fitness] Week 1 starts: weigh in, measure waist, take photos, do Upper A (plans/13-weeks.md) (due Monday 7 December 2026)
+- [Fitness] Make the first freezer burrito batch (12) (check Monday 4 January 2027)
 
 ## C
 - [admin] Remove mcgrath-ai.com from the Zoho account itself (Zoho admin), so its warnings stop: DNS is on Cloudflare, so the Squarespace DNS edit changes nothing

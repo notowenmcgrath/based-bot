@@ -72,3 +72,11 @@ Built on Owen's own upper/lower routine (see plans/fitness.md). Weights are your
 
 ## Every Friday (2 minutes)
 Weekly average weight, and the top sets of Smith bench, squat, RDL, pull-ups. Waist and photos in weeks 4, 8, 12 and 13.
+
+## Lunch: moving off Chipotle (Saturday 5 December 2026)
+- Weeks 1 to 4: Chipotle burrito as now.
+- Weeks 5 to 8: home freezer burritos Monday, Tuesday, Thursday; first batch Monday 4 January 2027.
+- Weeks 9 to 13: home burritos every weekday, Chipotle optional once a week.
+- Freezer burritos, 12 in about 75 minutes every 2 weeks: 4 lb chicken breast + salsa + taco seasoning in a slow cooker (low 6 hours), rice cooker 3 cups dry rice, 1 can black beans, 1 can corn, 12 large tortillas, a little cheese. 5 oz chicken, 1/2 cup rice, 2 tbsp beans, 2 tbsp corn each. Foil, freeze. Reheat about 3 to 4 minutes in the microwave; sour cream and salsa after. About 800 calories, 55 g protein, about 3 USD each (estimate).
+
+Page: https://claude.ai/artifact/EzibAiRnqr3QyXyXnuXCnJ (slug 7155d3e1-8799-4f00-b86d-ed160b8b315f)
