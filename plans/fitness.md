@@ -1,10 +1,10 @@
 # Fitness plan: 195 lb to 175 lb, keep and build muscle (Saturday 5 December 2026)
 Full gym, 5-6 days. Sunday off (God and outdoor time: a walk or hike counts).
-Height and age not in my files, so calories are an estimate: adjust by the scale.
+Height 5 ft 10 in. Age not in my files (changes the estimate by only about 5 calories a year). Calories are an estimate: adjust by the scale.
 
 ## Targets
 - Pace: 0.75 to 1 lb a week. 20 lb takes about 20 to 26 weeks: around May or June 2027.
-- Calories: start about 2,400 a day (estimate: about 2,900 maintenance minus 500).
+- Calories: start about 2,500 a day (Mifflin-St Jeor at 5 ft 10 in, 195 lb, lifting 4-5 days plus basketball: maintenance about 3,000 to 3,200, minus about 550).
 - Protein: 175 to 195 g a day (about 1 g per lb of goal weight). Carbs around training, fats about 60 to 80 g.
 - Steps: 8,000 to 10,000 a day. Sleep: 7 to 9 hours.
 - Weigh every morning, track the weekly average. Losing under 0.5 lb a week for 2 weeks: cut 150 to 200 calories. Over 1.5 lb a week: add 150 to 200.

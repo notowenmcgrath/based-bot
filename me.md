@@ -61,3 +61,5 @@ Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90
 - Opt-out line and business address in every email (CAN-SPAM).
 - Watch reply rate (aim above 2%) and bounce rate (under 2%). Verify addresses before sending.
 - A reply's goal is a 15-minute call to qualify, not a sale.
+
+Height: 5 ft 10 in. Weight 195 lb (Saturday 5 December 2026).
