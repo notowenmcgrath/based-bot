@@ -15,6 +15,7 @@
 - Saturday 5 December 2026: automations upsell = narrow ones like missed-call text back and review request automation. AI mentorship kept for a different audience later, not for contractors.
 - Saturday 5 December 2026: rebuild rule. Client's site works: fixes are part of the 497 USD/month, no extra charge. Site doesn't work or no site: build a new one for 997 USD once (first 3; then 1,997 USD), then 497 USD/month on top. Never charge twice for the same work.
 - Saturday 5 December 2026: do not name Billy or Stillwater on mcgrath-ai.com.
+- Saturday 5 December 2026: no paid ads for McGrathAi yet. Get client 1, proof and a known close rate first (about 10 sales calls).
 
 ## Open, not decided
 - Quo (formerly OpenPhone) for missed-call text-back: about 15-19 USD/month + 10DLC registration about 19.50 USD once and 1.50-3 USD/month. Needs a privacy policy and SMS terms on the site. Research only, not confirmed (Saturday 5 December 2026).
