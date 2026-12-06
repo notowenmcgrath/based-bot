@@ -27,3 +27,14 @@ Saved: Thursday 3 December 2026 (from Owen's Social Media Marketing class notes,
 
 ## Analytics to Track Per Post
 - Reach/views, likes, comments, shares, saves, plus profile visits, website clicks, messages, and leads.
+
+## Weekly rotation (from the Grok bot, Thursday 3 December 2026; saved Sunday 6 December 2026)
+- Monday: timelapse with voiceover
+- Tuesday: Google Maps screen recording (top 3 vs #8, one reason they win, "Comment MAPS")
+- Wednesday: door-to-door lesson (text on LinkedIn and Facebook)
+- Thursday: timelapse with voiceover
+- Friday: Two Truths and a Lie, or a 3-bullet Google profile tip
+- Saturday: website or Maps comparison (carousel)
+- Sunday: weekly recap (clashes with the Sunday rule: no business on Sundays; schedule it ahead or move it to Saturday)
+- Each video to Instagram and Facebook, takeaway as a LinkedIn text post. Quick-check poll is a sixth format.
+- From the final's analytics: put a link to mcgrath-ai.com in every post (Facebook had 0 link clicks, no post had a link).
