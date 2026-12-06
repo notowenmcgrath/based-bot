@@ -21,7 +21,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Batch 3 Day 3 follow-ups (due Tuesday 8 December 2026)
 - [First paying client] Write 5 simple qualifying questions for the 15-minute Maps check call (from Arno Week 4)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
-- [First paying client] Cold email setup: pick 2 sending domains (lookalikes of mcgrath-ai.com) and show me the list and prices before buying (check Monday 7 December 2026)
+- [First paying client] Cold email setup, block 1: pick 2 sending domains (options: getmcgrath-ai.com, trymcgrath-ai.com, usemcgrathai.com, mcgrathaihq.com), buy them in Cloudflare, add them to Workspace (check Monday 7 December 2026)
 - [First paying client] Cold email setup: confirm Instantly Growth price (47 USD a month, 37.60 USD on annual, as listed Sunday 6 December 2026) before buying (check Monday 7 December 2026)
 - [First paying client] Cold email setup: once domains are bought, set up 4 inboxes (2 per domain) in Google Workspace with SPF, DKIM, DMARC and start warmup (2 to 3 weeks)
 - [Website, mcgrath-ai.com] Ask Billy for an honest Google review of McGrathAi once his site is live (your profile has 0 reviews)
