@@ -9,8 +9,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## A
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (from Monday 7 December 2026)
-- [admin] Fill the social media final deck (school/social-final): send me post screenshots and links, analytics screenshots, what you changed and why, slide template yes/no (due Sunday 6 December 2026; present Monday 7 December 09:30; .pptx due Wednesday 9 December 2026 23:59)
-- [admin] Present in class 09:30 (due Monday 7 December 2026)
+- [admin] Fill the social media final deck (school/social-final): send me post screenshots and links, analytics screenshots, what you changed and why, slide template yes/no (due Sunday 6 December 2026; present Monday 7 or Wednesday 9 December from 09:35, about 4 minutes; .pptx due Wednesday 9 December 2026 23:59)
+- [admin] Present in class: starts 09:35, about 4 minutes; your day (Monday 7 or Wednesday 9 December) not in my files (due Monday 7 December 2026)
 
 ## B
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
