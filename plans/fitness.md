@@ -29,8 +29,8 @@ Height 5 ft 10 in. Age not in my files (changes the estimate by only about 5 cal
 - 175 lb around May or June 2027 (20 to 26 weeks). Then about 6 months at maintenance or a slow gain (+0.25 lb a week) to add arm and chest size.
 
 ## Daily eating (about 2,500 calories, about 190 g protein; Chipotle figures from memory, check the Chipotle nutrition calculator)
-- Morning: coffee (black or a splash of milk) + shake, 2 scoops in milk + banana: about 500 cal, 55 g protein.
-- Lunch: Chipotle bowl: double chicken, white rice, black beans, fajita veggies, salsa, lettuce, cheese. Skip chips, queso, sour cream: about 850 cal, 80 g protein.
-- Dinner (the planned meal, cook 3 to 4 at once): 6 to 8 oz chicken, lean ground beef or turkey + 1 to 1.5 cups rice or potatoes + a vegetable: about 700 cal, 50 to 60 g protein.
-- Snack if hungry or after basketball: Greek yogurt or cottage cheese + fruit: about 250 cal, 20 to 25 g protein.
+- Morning: coffee (black or a splash of milk) + shake, 1 to 2 scoops in milk + apple, berries or 1/2 cup oats (instead of banana): about 400 to 500 cal, 30 to 55 g protein.
+- Lunch: Chipotle burrito: double chicken, rice OR beans (not both), corn, sour cream, fresh salsa or fajita veggies optional (low calorie, more food for the same calories). Skip cheese and chips: about 1,000 to 1,100 cal, 80 g protein. Full burrito with everything is about 1,300.
+- Dinner (the planned meal, cook 3 to 4 at once): 6 to 7 oz 93/7 lean ground beef + 1 cup cooked rice or a medium potato + a vegetable: about 650 cal, 45 to 50 g protein. Groceries about 30 to 35 USD a week for 7 dinners (beef about 8.20 USD a lb, BLS March 2026; rice and potatoes estimated).
+- Snack if hungry or after basketball (no yogurt or cottage cheese): beef jerky, 1 scoop shake, protein bar, 3 hard-boiled eggs or turkey slices: about 200 to 250 cal, 20 to 25 g protein.
 - Rules: water all day, no liquid sugar (sweet coffee drinks, soda), alcohol rarely. Most carbs around training and basketball.
