@@ -26,6 +26,7 @@ Height 5 ft 10 in. Age not in my files (changes the estimate by only about 5 cal
 - Check in every 4 weeks: weight average, arm and waist measurements, photos.
 
 ## Timeline
+- Checkpoint at 185 lb (about 10 to 13 weeks, around early March 2027): check photos, waist and lifts. Still soft at the waist with lifts holding: keep cutting toward 175 to 180. Lean with abs showing: stop and build.
 - 175 lb around May or June 2027 (20 to 26 weeks). Then about 6 months at maintenance or a slow gain (+0.25 lb a week) to add arm and chest size.
 
 ## Daily eating (about 2,500 calories, about 190 g protein; Chipotle figures from memory, check the Chipotle nutrition calculator)
