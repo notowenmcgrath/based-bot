@@ -44,7 +44,9 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Fix Saturday hours on your Google profile to match the fixed ones (Owen: later), then click Sync in Bing Places
 - [Website, mcgrath-ai.com] Finish the AI baseline: prompt 1 on ChatGPT, then all 10 on Google AI Mode and Perplexity (ChatGPT done once, plans/ai-baseline.md)
 - [Website, mcgrath-ai.com] In Search Console, URL Inspection on mcgrath-ai.com/book-review, Request indexing, so Google sees the redirect
-- [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
+- [Website, mcgrath-ai.com] "How did you hear about us?" is live on the homepage form only. Add it to the free audit form and the Work With Us form (Arno AI SEO Step 1)
+- [Website, mcgrath-ai.com] Titles: only the homepage follows Arno's BEST + keyword + city, about 200 characters. The other 21 pages are 53 to 91 characters. Rewrite them (General SEO Step 3, Local SEO Step 4)
+- [Website, mcgrath-ai.com] Homepage first 100 words say "across Connecticut": change to "across Greater Hartford" (Local SEO Step 4)
 - [Website, mcgrath-ai.com] Put the Business Profile map in the footer too, and click it once to check it opens your profile (Arno Local SEO Step 4)
 - [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
 
