@@ -10,11 +10,11 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (from Monday 7 December 2026)
 - [admin] Export the social final deck as .pptx (Share › Export › PowerPoint), check the reel and the Google link, and email it to your teacher (due Wednesday 9 December 2026 23:59)
-- [admin] Present in class: be there by 09:30 Monday 7 AND Wednesday 9 December (missing either day = zero on the project); about 4 minutes; your day not in my files (due Monday 7 December 2026)
+- [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
-- [First paying client] Talk through the automated email reply to leads in my inbox (tool not chosen: n8n or other) (check Wednesday 9 December 2026)
+- [First paying client] Set up the automated email reply to leads in my inbox (tool not chosen: n8n or other) (check Tuesday 8 December 2026; Owen: Tuesday or Thursday)
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
 - [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
@@ -40,6 +40,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Fitness] Week 1 starts: weigh in, measure waist, take photos, do Upper A (plans/13-weeks.md) (due Monday 7 December 2026)
 - [Fitness] Make the first freezer burrito batch (12) (check Monday 4 January 2027)
 - [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
+- [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
 ## C
 - [admin] Remove mcgrath-ai.com from the Zoho account itself (Zoho admin), so its warnings stop: DNS is on Cloudflare, so the Squarespace DNS edit changes nothing
@@ -54,6 +55,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [admin] Presented the social media final in class (Monday 7 December 2026)
 - [First paying client] Workspace plan told: Business Starter (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Sent screenshots of Google search and the Google profile (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] SPF checked: correct for Google Workspace; DKIM and DMARC set; Zoho warning harmless (Saturday 5 December 2026)
