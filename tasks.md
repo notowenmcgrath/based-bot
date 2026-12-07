@@ -42,7 +42,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
 - [Website, mcgrath-ai.com] List McGrathAi on Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
-- [Website, mcgrath-ai.com] Saturday hours differ: Google and Bing show 9 AM-1 PM, site and me.md say 10:00-14:00. Pick one and make all match
+- [Website, mcgrath-ai.com] Fix Saturday hours on your Google profile to match the fixed ones (Owen: later), then click Sync in Bing Places
 - [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
 - [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
 - [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
