@@ -30,7 +30,6 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Ask Billy for an honest Google review of McGrathAi once his site is live (your profile has 0 reviews)
 - [Website, mcgrath-ai.com] Add 3 real photos to your Google profile: you, your logo, a screenshot of Billy's site
 - [Website, mcgrath-ai.com] Post your first update on your Google profile (Add update)
-- [Website, mcgrath-ai.com] Redirect mcgrath-ai.com/book-review to /free-google-business-profile-audit/ in Cloudflare: old page with old pitch and team@ email still shows on Google, now a 404
 - [Website, mcgrath-ai.com] Change your LinkedIn headline to match the offer: Local SEO for contractors, spelled McGrathAi
 - [Website, mcgrath-ai.com] Set the delivery time for the site rebuild offer (Grok guessed about a week)
 - [Website, mcgrath-ai.com] Add the site rebuild offer (997 USD first 3, then 1,997 USD) to mcgrath-ai.com: needs the delivery time
@@ -42,8 +41,6 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
-- [Website, mcgrath-ai.com] In Cloudflare, 301 redirect https://www.mcgrath-ai.com and http:// to https://mcgrath-ai.com in one hop (Arno General SEO Step 2: www loads as a second copy of the site)
-- [Website, mcgrath-ai.com] Make addresses without the end slash redirect with a 301, not a 307 (Arno General SEO Step 2)
 - [Website, mcgrath-ai.com] List McGrathAi on Bing Places, Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
 - [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
 - [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
@@ -64,6 +61,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [Website, mcgrath-ai.com] 3 Cloudflare redirect rules live: www and http to https://mcgrath-ai.com, end slash as 301, /book-review to the audit page; every old address lands in 1 hop (Monday 7 December 2026)
 - [First paying client] Batch 1 Day 5 and Batch 2 Day 3 follow-ups sent, 20 emails, 15:50-15:52 (Monday 7 December 2026)
 - [First paying client] Arno's SOPs saved as skills: General SEO, Google Ads, AI SEO, Meta Ads, Local SEO, writing style (Monday 7 December 2026)
 - [admin] Presented the social media final in class (Monday 7 December 2026)
