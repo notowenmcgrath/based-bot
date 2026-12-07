@@ -13,6 +13,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Present in class: be there by 09:30 Monday 7 AND Wednesday 9 December (missing either day = zero on the project); about 4 minutes; your day not in my files (due Monday 7 December 2026)
 
 ## B
+- [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
 - [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
