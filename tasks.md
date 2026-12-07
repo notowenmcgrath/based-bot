@@ -44,7 +44,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Fix Saturday hours on your Google profile to match the fixed ones (Owen: later), then click Sync in Bing Places
 - [Website, mcgrath-ai.com] Finish the AI baseline: prompt 1 on ChatGPT, then all 10 on Google AI Mode and Perplexity (ChatGPT done once, plans/ai-baseline.md)
 - [Website, mcgrath-ai.com] In Search Console, URL Inspection on mcgrath-ai.com/book-review, Request indexing, so Google sees the redirect
-- [Website, mcgrath-ai.com] Site fixes are ready (commit 2285ba8 in the mcgrath-ai.com repo), not uploaded: the safety check blocked the upload. Upload after Owen's yes, then click the footer map once to check it opens the profile
+- [Website, mcgrath-ai.com] Upload the site fixes from your Mac: in the mcgrath-ai.com folder run npx wrangler deploy (uploads from this cloud session fail: the proxy swaps Cloudflare's upload pass for the token). Then click the footer map once to check it opens the profile
 - [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
 
 ## C
