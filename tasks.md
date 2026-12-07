@@ -13,6 +13,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
+- [McGrathAi] Answer every comment on the Monday 7 December debrief video with what ChatGPT recommends for their trade and town, then offer the free 2-minute Maps check by email (check Tuesday 8 December 2026)
 - [First paying client] Have Grok space sends 3 to 5 minutes apart, 07:00-09:00 Eastern; today's 20 went out in 2.5 minutes (from Tuesday 8 December 2026)
 - [First paying client] Spam test: send one follow-up copy to mail-tester.com and one to your personal Gmail; check the score and that it lands in Primary (check Tuesday 8 December 2026)
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
