@@ -9,7 +9,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## A
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (from Monday 7 December 2026)
-- [admin] Fill the social media final deck (school/social-final): send me post screenshots and links, analytics screenshots, what you changed and why, slide template yes/no (due Sunday 6 December 2026; present Monday 7 or Wednesday 9 December from 09:35, about 4 minutes; .pptx due Wednesday 9 December 2026 23:59)
+- [admin] Export the social final deck as .pptx (Share › Export › PowerPoint), check the reel and the Google link, and email it to your teacher (due Wednesday 9 December 2026 23:59)
 - [admin] Present in class: be there by 09:30 Monday 7 AND Wednesday 9 December (missing either day = zero on the project); about 4 minutes; your day not in my files (due Monday 7 December 2026)
 
 ## B
@@ -39,6 +39,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Paste or point me to each of Arno's SOPs so I save them as skills in the repo (check Monday 7 December 2026)
 - [Fitness] Week 1 starts: weigh in, measure waist, take photos, do Upper A (plans/13-weeks.md) (due Monday 7 December 2026)
 - [Fitness] Make the first freezer burrito batch (12) (check Monday 4 January 2027)
+- [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
 
 ## C
 - [admin] Remove mcgrath-ai.com from the Zoho account itself (Zoho admin), so its warnings stop: DNS is on Cloudflare, so the Squarespace DNS edit changes nothing
