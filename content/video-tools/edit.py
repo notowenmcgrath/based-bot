@@ -38,7 +38,7 @@ def run(c): subprocess.run(c,check=True)
 def dur(f): return float(json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','json',f],capture_output=True,text=True).stdout)['format']['duration'])
 T=dur(VO); tld=dur(TL)
 # speech intervals
-r=subprocess.run(['ffmpeg','-i',VO,'-af','silencedetect=noise=-35dB:d=0.3','-f','null','-'],capture_output=True,text=True).stderr
+r=subprocess.run(['ffmpeg','-i',VO,'-af','silencedetect=noise=-38dB:d=0.2','-f','null','-'],capture_output=True,text=True).stderr
 ss=[float(x) for x in re.findall(r'silence_start: ([\d.]+)',r)]; se=[float(x) for x in re.findall(r'silence_end: ([\d.]+)',r)]
 sil=list(zip(ss,se+[T]*(len(ss)-len(se))))
 speech=[];cur=0
@@ -56,8 +56,8 @@ mids=[(a+b)/2 for a,b in sil]
 chars=[len(l) for l,_ in S]; tot=sum(chars); acc=0; bounds=[0.0]
 for c in chars[:-1]:
     acc+=c; t=sp2t(sp_total*acc/tot)
-    near=[m for m in mids if abs(m-t)<0.9]
-    bounds.append(min(near,key=lambda m:abs(m-t)) if near else t)
+    near=[m for m in mids if abs(m-t)<1.2 and m>bounds[-1]+0.8 and m not in bounds]
+    bounds.append(min(near,key=lambda m:abs(m-t)) if near else max(t,bounds[-1]+0.8))
 bounds.append(T)
 for i in range(1,len(bounds)): bounds[i]=max(bounds[i],bounds[i-1]+0.2)
 slots=[(bounds[i],bounds[i+1],S[i][0],S[i][1]) for i in range(len(S))]
