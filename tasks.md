@@ -8,17 +8,17 @@ Proposed Saturday 5 December 2026, not yet agreed:
 
 ## A
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
-- [First paying client] Send Batch 2 Day 3 follow-ups from my drafts (from Monday 7 December 2026)
 - [admin] Export the social final deck as .pptx (Share › Export › PowerPoint), check the reel and the Google link, and email it to your teacher (due Wednesday 9 December 2026 23:59)
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
+- [First paying client] Have Grok space sends 3 to 5 minutes apart, 07:00-09:00 Eastern; today's 20 went out in 2.5 minutes (from Tuesday 8 December 2026)
+- [First paying client] Spam test: send one follow-up copy to mail-tester.com and one to your personal Gmail; check the score and that it lands in Primary (check Tuesday 8 December 2026)
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
 - [First paying client] Set up the automated email reply to leads in my inbox (tool not chosen: n8n or other) (check Tuesday 8 December 2026; Owen: Tuesday or Thursday)
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
 - [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
-- [First paying client] Send Batch 1 Day 5 follow-ups from my drafts (due Monday 7 December 2026)
 - [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
 - [First paying client] Send Batch 3 Day 3 follow-ups from my drafts (due Tuesday 8 December 2026)
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
@@ -62,6 +62,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Batch 1 Day 5 and Batch 2 Day 3 follow-ups sent, 20 emails, 15:50-15:52 (Monday 7 December 2026)
 - [First paying client] Arno's SOPs saved as skills: General SEO, Google Ads, AI SEO, Meta Ads, Local SEO, writing style (Monday 7 December 2026)
 - [admin] Presented the social media final in class (Monday 7 December 2026)
 - [First paying client] Workspace plan told: Business Starter (Saturday 5 December 2026)
