@@ -41,7 +41,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
-- [Website, mcgrath-ai.com] List McGrathAi on Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
+- [Website, mcgrath-ai.com] List McGrathAi on GoodFirms and Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
 - [Website, mcgrath-ai.com] Fix Saturday hours on your Google profile to match the fixed ones (Owen: later), then click Sync in Bing Places
 - [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
 - [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
@@ -63,6 +63,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [Website, mcgrath-ai.com] Listed on Bing Places and Clutch (Monday 7 December 2026)
 - [Website, mcgrath-ai.com] 3 Cloudflare redirect rules live: www and http to https://mcgrath-ai.com, end slash as 301, /book-review to the audit page; every old address lands in 1 hop (Monday 7 December 2026)
 - [First paying client] Batch 1 Day 5 and Batch 2 Day 3 follow-ups sent, 20 emails, 15:50-15:52 (Monday 7 December 2026)
 - [First paying client] Arno's SOPs saved as skills: General SEO, Google Ads, AI SEO, Meta Ads, Local SEO, writing style (Monday 7 December 2026)
