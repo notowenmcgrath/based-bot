@@ -1,7 +1,7 @@
 # Ready to paste (drafts for Owen's OK)
 
-## Homepage title (L, website): now about 200 characters; Google cuts at about 60
-Local SEO for Contractors in West Hartford, CT | McGrathAi
+## Homepage title (L, website)
+Withdrawn Monday 7 December 2026: Arno's General SEO and Local SEO SOPs say keep the title long (about 200 characters, ignore the 60-character rule). Keep the current long title.
 
 ## LinkedIn headline (L25)
 Local SEO for home service contractors in Greater Hartford | Top 3 on Google Maps in 90 days | McGrathAi

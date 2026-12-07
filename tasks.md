@@ -36,11 +36,18 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Find 10 new leads (daily)
 - [Real World coursework] Do today's 30 Days To $10k/Month lesson (daily)
 - [admin] Set the first recorded talk with Peyton (check Tuesday 8 December 2026)
-- [First paying client] Paste or point me to each of Arno's SOPs so I save them as skills in the repo (check Monday 7 December 2026)
 - [Fitness] Week 1 starts: weigh in, measure waist, take photos, do Upper A (plans/13-weeks.md) (due Monday 7 December 2026)
 - [Fitness] Make the first freezer burrito batch (12) (check Monday 4 January 2027)
 - [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
+
+- [Website, mcgrath-ai.com] In Cloudflare, 301 redirect https://www.mcgrath-ai.com and http:// to https://mcgrath-ai.com in one hop (Arno General SEO Step 2: www loads as a second copy of the site)
+- [Website, mcgrath-ai.com] Make addresses without the end slash redirect with a 301, not a 307 (Arno General SEO Step 2)
+- [Website, mcgrath-ai.com] List McGrathAi on Clutch, GoodFirms and Trustpilot, free listing, same name, phone and one-liner as the site (Arno quick win Step E)
+- [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
+- [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
+- [Website, mcgrath-ai.com] Put the Business Profile map in the footer too, and click it once to check it opens your profile (Arno Local SEO Step 4)
+- [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
 
 ## C
 - [admin] Remove mcgrath-ai.com from the Zoho account itself (Zoho admin), so its warnings stop: DNS is on Cloudflare, so the Squarespace DNS edit changes nothing
@@ -55,6 +62,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Arno's SOPs saved as skills: General SEO, Google Ads, AI SEO, Meta Ads, Local SEO, writing style (Monday 7 December 2026)
 - [admin] Presented the social media final in class (Monday 7 December 2026)
 - [First paying client] Workspace plan told: Business Starter (Saturday 5 December 2026)
 - [Website, mcgrath-ai.com] Sent screenshots of Google search and the Google profile (Saturday 5 December 2026)
