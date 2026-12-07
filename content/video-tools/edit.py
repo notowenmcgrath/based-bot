@@ -78,7 +78,7 @@ cta.save(B+'cta.png')
 # background: timelapse sped to T, 9:16 with blurred fill
 speed=tld/T
 run(['ffmpeg','-loglevel','error','-y','-i',TL,'-an','-filter_complex',
- f"[0:v]setpts=PTS/{speed},fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.15[bg];[b]scale={W}:-2:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-80,trim=0:{T}",
+ f"[0:v]setpts=PTS/{speed},fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.15[bg];[b]scale={W}:-2:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:'if(gte(h,H),0,(H-h)/2-80)',trim=0:{T}",
  '-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',B+'bg.mp4'])
 # card clips with punch-in zoom
 inputs=['-i',B+'bg.mp4','-i',VO]; fc=[]; last='0:v'; k=2
