@@ -1,20 +1,22 @@
-ChatGPT recommended my business number one today.|01_hook
-I have zero Google reviews.|01_hook
-I'm Owen. Local SEO for contractors in West Hartford.|
-Today, twenty follow-up emails.|02_emails
-Zero replies so far.|02_emails
-Then I asked ChatGPT who a contractor should hire.|
-Plumber in Manchester? Me, first.|03_manchester
-Landscaper in Windsor? First again.|04_windsor
-Painter in Simsbury? Not on the list.|05_simsbury
-Why? It can't verify my results.|06_verify
-No reviews.|07_reviews
-So I listed McGrathAi on five sites.|08_listings
-And fixed my redirects.|09_redirects
-Then I checked my own site.|
+So ChatGPT just recommended my business. Number one.|01_hook
+Problem is, I've got zero Google reviews.|01_hook
+Quick context. I'm Owen, I do local SEO for contractors around West Hartford.|
+Today I sent twenty follow-up emails.|02_emails
+Nobody's written back yet.|02_emails
+Then I got curious and asked ChatGPT who a contractor should hire.|
+Plumber in Manchester? It picked me first.|03_manchester
+Landscaper in Windsor? Me again.|04_windsor
+Painter in Simsbury? Didn't even make the list.|05_simsbury
+And it straight up told me why.|06_verify
+It can't verify my results.|06_verify
+No reviews. Fair.|07_reviews
+So I put McGrathAi on five sites.|08_listings
+Fixed my site's redirects. Boring, but it matters.|09_redirects
+Then I checked my own website.|
 21 of 22 page titles were wrong.|10_titles
-Sixteen rewritten.|10_titles
+On my own site. And I do this for a living.|10_titles
+Got sixteen of them rewritten.|10_titles
 Tomorrow, ten more follow-ups.|
-Zero is a number I can change.|
-Contractor near Hartford? Comment your trade and town.|CTA
-I'll check who ChatGPT recommends for you.|CTA
+Zero reviews isn't staying zero.|
+If you're a contractor near Hartford, drop your trade and your town in the comments.|CTA
+I'll ask ChatGPT who it recommends for you and tell you what it says.|CTA
