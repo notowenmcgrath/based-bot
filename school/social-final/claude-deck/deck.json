@@ -26,35 +26,25 @@
   "lists": "css",
   "order": [
     "cover",
-    "audience",
-    "plan",
-    "reel",
-    "allposts",
-    "post1",
-    "post2",
-    "post3",
+    "was",
+    "posted",
+    "numbers",
     "account",
-    "change1",
-    "change2",
-    "result",
+    "going",
     "learned"
   ],
   "sections": {
     "s1": {
-      "description": "Who I reach and the plan",
+      "description": "Where I was: the plan and what I posted",
       "start": "cover"
     },
     "s2": {
-      "description": "The posts I published, with their numbers",
-      "start": "allposts"
+      "description": "Where I am: what the numbers show",
+      "start": "numbers"
     },
     "s3": {
-      "description": "What I changed because of the numbers",
-      "start": "change1"
-    },
-    "s4": {
-      "description": "What I learned and what's next",
-      "start": "learned"
+      "description": "Where I'm going: changes and lessons",
+      "start": "going"
     }
   },
   "title": "McGrathAi Social Media Final"
