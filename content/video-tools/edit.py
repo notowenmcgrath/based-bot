@@ -59,6 +59,10 @@ for c in chars[:-1]:
     near=[m for m in mids if abs(m-t)<1.2 and m>bounds[-1]+0.8 and m not in bounds]
     bounds.append(min(near,key=lambda m:abs(m-t)) if near else max(t,bounds[-1]+0.8))
 bounds.append(T)
+if os.environ.get('STARTS'):
+    st=[float(x) for x in open(os.environ['STARTS']).read().split()]
+    assert len(st)==len(S),(len(st),len(S))
+    bounds=[0.0]+st[1:]+[T]
 for i in range(1,len(bounds)): bounds[i]=max(bounds[i],bounds[i-1]+0.2)
 slots=[(bounds[i],bounds[i+1],S[i][0],S[i][1]) for i in range(len(S))]
 json.dump(slots,open(B+'slots.json','w'),indent=1)
