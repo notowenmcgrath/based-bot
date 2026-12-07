@@ -41,7 +41,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website, mcgrath-ai.com] Open the Search Console email "New reasons prevent pages from being indexed" (Redirect error) and see which page it names (check Tuesday 8 December 2026)
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
-- [Website, mcgrath-ai.com] List McGrathAi on Bing Places, Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
+- [Website, mcgrath-ai.com] List McGrathAi on Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
+- [Website, mcgrath-ai.com] Saturday hours differ: Google and Bing show 9 AM-1 PM, site and me.md say 10:00-14:00. Pick one and make all match
 - [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
 - [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
 - [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
@@ -57,6 +58,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## D
 
 ## W
+- [Website, mcgrath-ai.com] Bing Places listing: verified, synced with Google, publishing in 7-12 days, since Monday 7 December 2026 (check Monday 21 December 2026)
 - [First paying client] Billy Allen: domain choice and photos, since Friday 4 December 2026 (check Tuesday 8 December 2026)
 - [First paying client] Prospects Batch 1, 2, 3 (31 emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
