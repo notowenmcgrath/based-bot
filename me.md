@@ -43,6 +43,9 @@ Wanted: both Gmails and both Google Calendars, Apple Calendar. Connected in this
 ## My brief
 Around 07:45 Eastern, this chat only, no Telegram. Short chat version (under ~90 words): top thing, today's plan, top three, what needs me, what's new. Full brief on the Daily Brief page.
 
+## Site deploys (Monday 7 December 2026)
+mcgrath-ai.com and www are served by Cloudflare Worker morning-glitter-3d74 (static files; backup repo notowenmcgrath/mcgrath-ai.com). Billy's preview: Worker stillwater-preview. Claude can upload with wrangler using the Cloudflare API token saved in the cloud environment (name Claude-Clanker-site-deploy, mcgrath-ai.com only, expires Tuesday 7 December 2027). Every upload only after Owen's yes on the exact change.
+
 ## Campus advice
 - Arno, Local SEO SOP (as relayed from the Grok bot, Saturday 5 December 2026): no rebuild offer; website work is part of the Local SEO job and he puts no price on it. Step 4 is about an hour of fixes on the client's existing site: best title, one H1 with main category + town, H2s for services, name/address/phone in the footer, map embedded from the Google profile, review text, 10 FAQs, privacy, terms, sitemap and robots files. Later steps add service pages and area pages.
 - Arno, 30 Days Week 4 (Saturday 5 December 2026): sales is the most important skill to develop. Arno has done every type of sales and will teach it in the coming lessons.
