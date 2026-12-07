@@ -42,7 +42,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Paste Grok's lead list and email cadence into this chat, so my files match what Grok tracks (check Monday 7 December 2026)
 
 - [Website, mcgrath-ai.com] Fix Saturday hours on your Google profile to match the fixed ones (Owen: later), then click Sync in Bing Places
-- [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
+- [Website, mcgrath-ai.com] Finish the AI baseline: prompt 1 on ChatGPT, then all 10 on Google AI Mode and Perplexity (ChatGPT done once, plans/ai-baseline.md)
+- [Website, mcgrath-ai.com] In Search Console, URL Inspection on mcgrath-ai.com/book-review, Request indexing, so Google sees the redirect
 - [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
 - [Website, mcgrath-ai.com] Put the Business Profile map in the footer too, and click it once to check it opens your profile (Arno Local SEO Step 4)
 - [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
