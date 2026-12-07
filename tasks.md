@@ -7,6 +7,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Real World coursework] Week 4 of 30 Days To $10k/Month done. First: notes on the Week 4 lessons.
 
 ## A
+- [First paying client] When you open Grok: paste the handover, incl. send 3 to 5 minutes apart, 07:00-09:00, 20 to 30 a day (due Tuesday 8 December 2026)
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [admin] Export the social final deck as .pptx (Share › Export › PowerPoint), check the reel and the Google link, and email it to your teacher (due Wednesday 9 December 2026 23:59)
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
@@ -43,8 +44,9 @@ Proposed Saturday 5 December 2026, not yet agreed:
 
 - [Website, mcgrath-ai.com] In Cloudflare, 301 redirect https://www.mcgrath-ai.com and http:// to https://mcgrath-ai.com in one hop (Arno General SEO Step 2: www loads as a second copy of the site)
 - [Website, mcgrath-ai.com] Make addresses without the end slash redirect with a 301, not a 307 (Arno General SEO Step 2)
-- [Website, mcgrath-ai.com] List McGrathAi on Clutch, GoodFirms and Trustpilot, free listing, same name, phone and one-liner as the site (Arno quick win Step E)
+- [Website, mcgrath-ai.com] List McGrathAi on Bing Places, Clutch, GoodFirms, Trustpilot from plans/listing-sheet.md (Arno quick win Step E)
 - [Website, mcgrath-ai.com] Add mcgrath-ai.com to Bing Webmaster Tools (import from Search Console) (Arno AI SEO Step 8)
+- [Website, mcgrath-ai.com] Run the AI baseline: 10 prompts x 3 runs on ChatGPT, Google AI Mode, Perplexity (plans/ai-baseline.md)
 - [Website, mcgrath-ai.com] Add "How did you hear about us?" to your contact and audit forms (Arno AI SEO Step 1)
 - [Website, mcgrath-ai.com] Put the Business Profile map in the footer too, and click it once to check it opens your profile (Arno Local SEO Step 4)
 - [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
