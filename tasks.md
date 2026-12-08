@@ -49,6 +49,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Website] After the upload: Search Console, URL Inspection on the homepage, Request indexing (Google still shows the old "Websites for Exterior Contractors" text). Same for /services/google-ads/ and /services/local-seo/
 - [Website] Cloudflare dashboard, Security, Bots: check "Block AI bots" / AI Crawl Control is off for mcgrath-ai.com (Arno AI SEO Step 1; my token can't read it)
 - [Website] Send Claude your Clutch, GoodFirms, Trustpilot and Bing Places profile links, to add to the homepage schema (sameAs)
+- [Website, mcgrath-ai.com] Click the links in the Apple Account verify email and the Trustpilot activation email (both in owen@, Monday 7 December 2026)
 - [Listings] Next free listings: Yelp (Arno: matters for ChatGPT), Apple Business Connect, then The Manifest (comes with Clutch), DesignRush, UpCity. Use plans/listing-sheet.md
 - [admin] Fill in section 6 of the writing style skill: your sign-off, phrases you say, two pieces you wrote (.claude/skills/writing-style)
 

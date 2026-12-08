@@ -3,7 +3,7 @@
 ## 1. First paying client
 Finished: an agreed exchange where I get paid and deliver the service.
 Stands: offer live (497 USD/month). Batch 1 (10 emails) sent Thursday 3 December 2026, Batch 2 (10) Friday 4 December 2026. No replies as of Saturday 5 December 2026 07:52. Billy Allen free case study (Stillwater) under way; call sheet ready. Cold email scaling plan parked to next week.
-Next: send Batch 2 Day 3 follow-ups (Monday 7 December 2026).
+Next: Batch 3 Day 3 follow-ups through Grok (Tuesday 8 December 2026). Batch 2 Day 3 and Batch 1 Day 5 sent Monday 7 December 2026; no replies as of Tuesday 8 December 2026 07:50.
 
 ## 2. Real World coursework
 Finished: the full Business Mastery course list, starting with 30 Days To $10k/Month.
