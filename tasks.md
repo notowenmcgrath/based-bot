@@ -20,8 +20,10 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Approve the Apps Script I write: instant booking confirmation email + 07:00 reminder email on call days (free)
 - [First paying client] Tell me who provides your business phone number (cell carrier, Google Voice, other): decides the missed-call text-back setup
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
-- [First paying client] Send Batch 1 Day 7 follow-ups (due Wednesday 9 December 2026)
-- [First paying client] Send Batch 2 Day 5 follow-ups (due Wednesday 9 December 2026)
+- [First paying client] Send Batch 3 Day 5 follow-ups, 10 (due Thursday 10 December 2026)
+- [First paying client] Send Batch 2 Day 7 follow-ups, 10, the last email (due Friday 11 December 2026; you're in New York City that day)
+- [First paying client] Send Batch 3 Day 7 and Batch 5 Day 3 follow-ups, 20 (due Saturday 12 December 2026)
+- [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Friday 11 December 2026)
 - [First paying client] Send Batch 4 Day 3 follow-ups, 11 (due Friday 11 December 2026; you're in New York City that day)
 - [First paying client] Find a working email for Go Home Experts: first email bounced
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
@@ -65,9 +67,10 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## W
 - [Website, mcgrath-ai.com] Bing Places listing: verified, synced with Google, publishing in 7-12 days, since Monday 7 December 2026 (check Monday 21 December 2026)
 - [First paying client] Billy Allen: domain choice and photos, since Friday 4 December 2026 (check Tuesday 8 December 2026)
-- [First paying client] Prospects Batch 1, 2, 3, 4 (43 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
+- [First paying client] Prospects Batch 1 to 5 (53 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Batch 1 Day 7 and Batch 2 Day 5 follow-ups sent, plus 10 Batch 5 first emails (seen in Sent mail, Wednesday 9 December 2026)
 - [First paying client] Batch 3 Day 3 follow-ups sent, about 4 minutes apart; 12 Batch 4 first emails sent (seen in Sent mail, Tuesday 8 December 2026)
 - [First paying client] Spam test emails sent to mail-tester.com and personal Gmail (seen in Sent mail, Tuesday 8 December 2026)
 - [Website, mcgrath-ai.com] Listed on Bing Places, Bing Webmaster Tools, Clutch, GoodFirms, Trustpilot (Monday 7 December 2026)
