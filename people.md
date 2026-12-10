@@ -31,3 +31,7 @@ Staying Monday 7 to Wednesday 16 December 2026. Recorded good talk planned; firs
 
 ## Brother (name unknown)
 Home Wednesday 16 December 2026 until a few weeks into January 2027.
+
+## Matt Henney (LinkedIn, 1st connection)
+Vice President of Sales (from his LinkedIn). Commented on Owen's LinkedIn post Thursday 10 December 2026: sent a connection request, offered pointers by DM. Owen replies and DMs him (draft given in chat).
+Next: read his pointers and reply.
