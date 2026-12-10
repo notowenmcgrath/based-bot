@@ -13,7 +13,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
-- [First paying client] Forward the Joseph Verardi email plus his site link to Matt Henney (Henney.matthew@gmail.com), then set the strategy call when he's free (he's busy this week and next) (check Saturday 12 December 2026)
+- [First paying client] Email Matt Henney the BS Pest Solutions cold email plus their site (Henney.matthew@gmail.com), then set the strategy call when he's free (he's busy this week and next) (check Saturday 12 December 2026)
 - [McGrathAi] Answer every comment on the Monday 7 December debrief video with what ChatGPT recommends for their trade and town, then offer the free 2-minute Maps check by email (check Tuesday 8 December 2026)
 - [First paying client] Spam test sent Tuesday: open the mail-tester.com result page for the score, and check the copy in your personal Gmail landed in Primary
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
