@@ -13,7 +13,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
-- [First paying client] Accept Matt Henney's LinkedIn request, send the DM, then reply to his pointers (check Saturday 12 December 2026)
+- [First paying client] Forward the Joseph Verardi email plus his site link to Matt Henney (Henney.matthew@gmail.com), then set the strategy call when he's free (he's busy this week and next) (check Saturday 12 December 2026)
 - [McGrathAi] Answer every comment on the Monday 7 December debrief video with what ChatGPT recommends for their trade and town, then offer the free 2-minute Maps check by email (check Tuesday 8 December 2026)
 - [First paying client] Spam test sent Tuesday: open the mail-tester.com result page for the score, and check the copy in your personal Gmail landed in Primary
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
@@ -25,8 +25,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Batch 2 Day 7 follow-ups, 10, the last email (due Friday 11 December 2026; you're in New York City that day)
 - [First paying client] Send Batch 3 Day 7 and Batch 5 Day 3 follow-ups, 20 (due Saturday 12 December 2026)
 - [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Friday 11 December 2026)
-- [First paying client] Send Batch 4 Day 3 follow-ups, 11 (due Friday 11 December 2026; you're in New York City that day)
-- [First paying client] Find a working email for Go Home Experts: first email bounced
+- [First paying client] Find working emails for Go Home Experts, Armstrong Chimney and CT Chimney Repair: first emails bounced
+- [First paying client] Send Batch 6 Day 3 follow-ups, 8 (due Sunday 13 December 2026; Sundays are no business tasks, so Monday 14 December)
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Cold email setup, block 1: pick 2 sending domains (options: getmcgrath-ai.com, trymcgrath-ai.com, usemcgrathai.com, mcgrathaihq.com), buy them in Cloudflare, add them to Workspace (check Monday 7 December 2026)
@@ -68,7 +68,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## W
 - [Website, mcgrath-ai.com] Bing Places listing: verified, synced with Google, publishing in 7-12 days, since Monday 7 December 2026 (check Monday 21 December 2026)
 - [First paying client] Billy Allen: domain choice and photos, since Friday 4 December 2026 (check Tuesday 8 December 2026)
-- [First paying client] Prospects Batch 1 to 5 (53 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
+- [First paying client] Prospects Batch 1 to 6 (63 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
 - [First paying client] Batch 1 Day 7 and Batch 2 Day 5 follow-ups sent, plus 10 Batch 5 first emails (seen in Sent mail, Wednesday 9 December 2026)
