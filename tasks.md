@@ -7,12 +7,14 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Real World coursework] Week 4 of 30 Days To $10k/Month done. First: notes on the Week 4 lessons.
 
 ## A
+- [First paying client] Find the owner's name and own email for each prospect before the next first emails (Matt: info@ inboxes miss the owner). Sources: CT Secretary of State business search, About page, review replies, LinkedIn
 - [First paying client] When you open Grok: paste the handover, incl. send 3 to 5 minutes apart, 07:00-09:00, 20 to 30 a day (due Tuesday 8 December 2026)
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
 - [admin] Export the social final deck as .pptx (Share › Export › PowerPoint), check the reel and the Google link, and email it to your teacher (due Wednesday 9 December 2026 23:59)
 - [admin] Be in class by 09:30 Wednesday 9 December to watch the others (attendance required) (due Wednesday 9 December 2026)
 
 ## B
+- [Website, mcgrath-ai.com] Decide the homepage hero wording: soften 'worse competitors' and 'one dumb reason' (Matt found it aggressive; my softer version in the 10 December log), after D1
 - [First paying client] Email Matt Henney the BS Pest Solutions cold email plus their site (Henney.matthew@gmail.com), then set the strategy call when he's free (he's busy this week and next) (check Saturday 12 December 2026)
 - [McGrathAi] Answer every comment on the Monday 7 December debrief video with what ChatGPT recommends for their trade and town, then offer the free 2-minute Maps check by email (check Tuesday 8 December 2026)
 - [First paying client] Spam test sent Tuesday: open the mail-tester.com result page for the score, and check the copy in your personal Gmail landed in Primary
