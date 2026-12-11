@@ -24,6 +24,7 @@ College student, no job. One class a day:
 
 ## What comes back
 Daily: brief ~07:45, lead system (warm leads ~06:00, outreach drafts ~06:45, review ~07:20, nothing sent without my OK), 10 new leads, two work blocks, gym/run, a Business Mastery lesson, Shorts block after client work, posting (Education, Build, Personal) on Instagram, Facebook, LinkedIn. If a prospect replies: Maps check Loom within 24 hours, on camera, under 5 min.
+Weekday from Monday 14 December 2026 (Owen: up at 08:00): 08:00 up; 08:15 brief and replies first; 08:30-09:30 10 owner leads from Google Maps; 09:30-12:30 block 1, calls and walk-ins; 12:30 lunch; 13:30 gym; 15:00-17:30 block 2 (Maps check videos, owner research, site and profile); 17:30 debrief post; 18:00 30 Days lesson. Grok sends follow-ups 07:00-09:00 on its own. Saturday: same morning, review prep in the afternoon. Sunday off.
 Twice a month: call Michael Troiani (evening).
 Weekly: Tyler on Meta Ads (parked).
 While Peyton is here (Monday 7 to Wednesday 16 December 2026): a recorded good talk, for AI analysis.
