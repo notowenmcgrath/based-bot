@@ -7,6 +7,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [Real World coursework] Week 4 of 30 Days To $10k/Month done. First: notes on the Week 4 lessons.
 
 ## A
+- [First paying client] Pick 5 must-have accounts (Matt's plan): handwritten note, donuts before opening, then a call; ask about their problems, no pitch (check Sunday 13 December 2026: planning)
 - [First paying client] Find the owner's name and own email for each prospect before the next first emails (Matt: info@ inboxes miss the owner). Sources: CT Secretary of State business search, About page, review replies, LinkedIn
 - [First paying client] When you open Grok: paste the handover, incl. send 3 to 5 minutes apart, 07:00-09:00, 20 to 30 a day (due Tuesday 8 December 2026)
 - [Website, mcgrath-ai.com] Paste the corrected 'Building McGrathAi' paragraph into the Owen McGrath page (Billy not named) and cut the notowenmcgrath.com line
