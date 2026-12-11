@@ -16,7 +16,7 @@ Campus chat link: unknown.
 
 ## My week
 College student, no job. One class a day:
-- Monday, Wednesday 09:30-10:45. Tuesday, Thursday 12:30-13:45.
+- Monday, Wednesday 09:30-10:45. Tuesday, Thursday 12:30-13:45. Classes are over for the semester (Owen, Friday 11 December 2026); weekdays are free from Monday 14 December 2026.
 - Wake 08:00. Two 2-hour McGrathAi blocks (timelapse each), 15 min break between, 1 hour gym no matter what.
 - Business hours on the site: Monday-Friday 08:00-18:00, Saturday 10:00-14:00, Sunday closed (Eastern).
 - Weekend: no fixed commitments besides those Saturday hours.
