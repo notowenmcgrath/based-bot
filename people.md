@@ -34,5 +34,5 @@ Staying Monday 7 to Wednesday 16 December 2026. Recorded good talk planned; firs
 Home Wednesday 16 December 2026 until a few weeks into January 2027.
 
 ## Matt Henney (LinkedIn, 1st connection)
-Vice President of Sales (from his LinkedIn). Commented on Owen's LinkedIn post Thursday 10 December 2026: sent a connection request, offered pointers by DM. Owen replies and DMs him (draft given in chat). DM 18:45: asked for one email Owen sent plus the company's website; will set up a strategy call; slammed this week and next; Gmail Henney.matthew@gmail.com. Company unknown.
+Vice President of Sales (from his LinkedIn). Commented on Owen's LinkedIn post Thursday 10 December 2026: sent a connection request, offered pointers by DM. Owen replies and DMs him (draft given in chat). DM 18:45: asked for one email Owen sent plus the company's website; will set up a strategy call; slammed this week and next; Gmail Henney.matthew@gmail.com. Company: Metz Culinar... (cut off in his connection email; looks like food service). 19:07: asked for Owen's website too; advice: sales is a relationship business, don't be afraid to walk into an office. Faith shared.
 Next: Owen emails him the BS Pest Solutions cold email (best for landing a client: invisible on Maps despite 5.0 stars) and asks "email or offer?"; then the strategy call.
