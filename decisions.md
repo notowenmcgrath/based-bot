@@ -23,3 +23,4 @@
 - Saturday 5 December 2026: cold email done lean: 2 domains, 4 inboxes, Instantly Growth, leads from Google Maps by hand. About 80 USD a month plus about 22 USD a year for domains (estimate).
 - Saturday 5 December 2026: Sundays are for God and outdoor time. No business tasks on Sunday; schoolwork that is due is OK.
 - Saturday 5 December 2026: Fitness is project 5: 195 lb to 175 lb, plan in plans/fitness.md.
+- (Thursday 10 December 2026) New first emails go only to the owner's own email, found by name (CT Secretary of State, About page, review replies, LinkedIn, Facebook). Generic inboxes (info@, contact@, office@, service@) get no new first emails; those leads go on a call or walk-in list. Follow-ups already running finish as planned. Follow-ups repeat the first email's strongest point. Sent to Grok.
