@@ -17,7 +17,6 @@ Proposed Saturday 5 December 2026, not yet agreed:
 ## B
 - [First paying client] Start the lead automation: pick n8n or Claude, then step 1, Google Places API key and pricing check (steps in the 11 December log) (check Monday 14 December 2026)
 - [Website, mcgrath-ai.com] Decide the homepage hero wording: soften 'worse competitors' and 'one dumb reason' (Matt found it aggressive; my softer version in the 10 December log), after D1
-- [First paying client] Email Matt Henney the BS Pest Solutions cold email plus their site (Henney.matthew@gmail.com), then set the strategy call when he's free (he's busy this week and next) (check Saturday 12 December 2026)
 - [McGrathAi] Answer every comment on the Monday 7 December debrief video with what ChatGPT recommends for their trade and town, then offer the free 2-minute Maps check by email (check Tuesday 8 December 2026)
 - [First paying client] Spam test sent Tuesday: open the mail-tester.com result page for the score, and check the copy in your personal Gmail landed in Primary
 - [admin] Pause the weekly Roth IRA buy in Fidelity before the next one runs; restart when McGrathAi pays you (check Monday 7 December 2026)
@@ -30,6 +29,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Batch 3 Day 7 and Batch 5 Day 3 follow-ups, 20 (due Saturday 12 December 2026)
 - [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Friday 11 December 2026)
 - [First paying client] Find working emails for Go Home Experts, Armstrong Chimney and CT Chimney Repair: first emails bounced
+- [First paying client] Send Batch 7 Day 3 follow-ups, 10 (due Monday 14 December 2026)
 - [First paying client] Send Batch 6 Day 3 follow-ups, 8 (due Sunday 13 December 2026; Sundays are no business tasks, so Monday 14 December)
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
@@ -75,6 +75,8 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1 to 6 (63 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Emailed Matt the BS Pest cold email (Thursday 10 December) and replied to his feedback (Friday 11 December 12:21 Eastern)
+- [First paying client] Batch 2 Day 7 follow-ups, 10, sent Friday 11 December 12:13-12:47 Eastern
 - [First paying client] Batch 1 Day 7 and Batch 2 Day 5 follow-ups sent, plus 10 Batch 5 first emails (seen in Sent mail, Wednesday 9 December 2026)
 - [First paying client] Batch 3 Day 3 follow-ups sent, about 4 minutes apart; 12 Batch 4 first emails sent (seen in Sent mail, Tuesday 8 December 2026)
 - [First paying client] Spam test emails sent to mail-tester.com and personal Gmail (seen in Sent mail, Tuesday 8 December 2026)
