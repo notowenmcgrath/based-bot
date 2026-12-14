@@ -26,10 +26,11 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Send Billy a time for the Stillwater call, using the call sheet (check Monday 7 December 2026)
 - [First paying client] Send Batch 3 Day 5 follow-ups, 10 (due Thursday 10 December 2026)
 - [First paying client] Send Batch 2 Day 7 follow-ups, 10, the last email (due Friday 11 December 2026; you're in New York City that day)
-- [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Friday 11 December 2026)
+- [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Monday 14 December 2026)
 - [First paying client] Find working emails for Go Home Experts, Armstrong Chimney and CT Chimney Repair: first emails bounced
-- [First paying client] Send Batch 7 Day 3 follow-ups, 10 (due Monday 14 December 2026)
-- [First paying client] Send Batch 6 Day 3 follow-ups, 8 (due Sunday 13 December 2026; Sundays are no business tasks, so Monday 14 December)
+- [First paying client] Send Batch 7 Day 3 and Batch 5 Day 5 follow-ups, 20 (due Monday 14 December 2026)
+- [First paying client] Send Batch 8 Day 3 follow-ups, 10 (due Thursday 17 December 2026)
+- [First paying client] Offer the free case study (for a video testimonial) to Verardi, BS Pest Solutions, Bonding Brothers: call or walk in (check Tuesday 15 December 2026)
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
 - [First paying client] Cold email setup, block 1: pick 2 sending domains (options: getmcgrath-ai.com, trymcgrath-ai.com, usemcgrathai.com, mcgrathaihq.com), buy them in Cloudflare, add them to Workspace (check Monday 7 December 2026)
@@ -74,6 +75,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Prospects Batch 1 to 6 (63 first emails): any reply, since Thursday 3 December 2026 (check Tuesday 8 December 2026)
 
 ## Done
+- [First paying client] Sunday 13 December 20:10-21:04 Eastern: Batch 6 Day 3 (8, a day early), then Batch 8: 10 first emails to owners
 - [First paying client] Saturday 12 December 14:56-16:33 Eastern: Batch 5 Day 3 (10), Batch 4 Day 5 (10 seen, a day early), Batch 3 Day 7 (10, last email)
 - [First paying client] Emailed Matt the BS Pest cold email (Thursday 10 December) and replied to his feedback (Friday 11 December 12:21 Eastern)
 - [First paying client] Batch 2 Day 7 follow-ups, 10, sent Friday 11 December 12:13-12:47 Eastern
