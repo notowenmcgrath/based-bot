@@ -29,7 +29,7 @@ Proposed Saturday 5 December 2026, not yet agreed:
 - [First paying client] Call the 10 Batch 1 prospects: Day 7 was the last email (check Monday 14 December 2026)
 - [First paying client] Find working emails for Go Home Experts, Armstrong Chimney and CT Chimney Repair: first emails bounced
 - [First paying client] Send Batch 7 Day 3 and Batch 5 Day 5 follow-ups, 20 (due Monday 14 December 2026)
-- [First paying client] Send Batch 8 Day 3 follow-ups, 10 (due Thursday 17 December 2026)
+- [First paying client] Send Batch 8 Day 3 follow-ups, 10 (due Wednesday 16 December 2026; Grok drafts, morning run sends)
 - [First paying client] Offer the free case study (for a video testimonial) to Verardi, BS Pest Solutions, Bonding Brothers: call or walk in (check Tuesday 15 December 2026)
 - [First paying client] Read and OK the 5 qualifying questions I drafted (plans/call-questions.md)
 - [First paying client] Find a working email for McIntosh Painting: first email bounced
