@@ -24,3 +24,4 @@
 - Saturday 5 December 2026: Sundays are for God and outdoor time. No business tasks on Sunday; schoolwork that is due is OK.
 - Saturday 5 December 2026: Fitness is project 5: 195 lb to 175 lb, plan in plans/fitness.md.
 - (Thursday 10 December 2026) New first emails go only to the owner's own email, found by name (CT Secretary of State, About page, review replies, LinkedIn, Facebook). Generic inboxes (info@, contact@, office@, service@) get no new first emails; those leads go on a call or walk-in list. Follow-ups already running finish as planned. Follow-ups repeat the first email's strongest point. Sent to Grok.
+- (Monday 14 December 2026) First 3 clients free in exchange for a video testimonial and a before/after case study (Hormozi brainstorm). Billy (Stillwater) is #1. Slots 2 and 3: offer in person to the prospects with the clearest broken thing (Verardi, BS Pest Solutions, Bonding Brothers), then warm referrals.
