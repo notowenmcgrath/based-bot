@@ -33,3 +33,4 @@
 - (Monday 14 December 2026) Roles swapped for email: Grok does lead research and writes the emails (drafts); Based Bot sends approved drafts 3 to 5 minutes apart, max 30 a day, in a live chat only. Grok also keeps the daily brief.
 - (Monday 14 December 2026) Automatic Morning send run: 6:00 AM Eastern, Monday to Saturday, from Tuesday 15 December. No per-draft OK; Owen trusts Grok's drafts. Owen overrode the no-sends-in-scheduled-runs rule for this run only. Scheduled task trig_018LHdiR3ET4F3p5u8dksPHr.
 - (Monday 14 December 2026) Owen lifted two rules: the Morning send run may send without him in the chat, and Based Bot may email new leads Grok adds to the tracker even if they are not in the files.
+- (Monday 14 December 2026) Morning send run now runs every day, Sundays included (Owen's call). The run works on its own; Owen's Sunday stays free of business tasks.
