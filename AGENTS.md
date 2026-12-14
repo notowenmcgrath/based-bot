@@ -132,6 +132,7 @@ How the review looks. If this tool can show me a page (an artifact, a canvas, a 
 ## My rules
 - (Saturday 5 December 2026, from my setup answers) Brief around 07:45 Eastern, in this chat only. The chat version is short, under about 90 words: the top thing, today's plan, the top three, anything that needs me, and what's new. The full brief goes on the Daily Brief page.
 - (Saturday 5 December 2026) Draft only. I send emails myself from the drafts you make in owen@mcgrath-ai.com. Never send, post, buy, book or delete unless I say so in this chat.
+- (Monday 14 December 2026) Change: Grok researches leads and writes the emails as drafts in owen@mcgrath-ai.com. Based Bot sends the drafts I approve (my yes in this chat, or a yes I typed in Owen OK in the tracker), 3 to 5 minutes apart, at most 30 a day, only in a live chat, never in a scheduled run. Based Bot reads each draft before sending and holds any that break my rules. Still never post, buy, book or delete unless I say so in this chat.
 - (Saturday 5 December 2026) Never publish or use my personal cell for Google Maps chat.
 - (Saturday 5 December 2026) Prospects: I prefer email over text.
 - (Saturday 5 December 2026) Never use the old prices: 750, refund, 697, Coaching, 200.
