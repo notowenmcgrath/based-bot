@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>12 AI Agents for Local SEO | McGrathAi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: letter; margin: 0; }
+  :root {
+    --ink: #18181B;
+    --accent: #D96B43;
+    --line: #E5E0D8;
+    --muted: #6B6760;
+    --soft: #FAF7F3;
+    --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --sans: "Inter", "Plus Jakarta Sans", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-style: normal !important; }
+  html, body { background: #FFFFFF; color: var(--ink); font-family: var(--sans); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-size: 9.6pt; line-height: 1.5; }
+
+  .page {
+    width: 8.5in; height: 11in; padding: 0.6in 0.65in 0.55in;
+    position: relative; overflow: hidden; background: #FFFFFF;
+    page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  @media screen { body { background: #EEEAE4; } .page { margin: 24px auto; box-shadow: 0 2px 14px rgba(0,0,0,.08); } }
+
+  /* Wordmark */
+  .brand { display: flex; align-items: center; gap: 9px; font-family: var(--sans); font-weight: 800; font-size: 13pt; letter-spacing: -0.01em; }
+  .brand svg { width: 26px; height: 26px; flex: none; }
+  .brand .ai { color: var(--accent); }
+
+  /* Cover */
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-top .tag { font-size: 7.5pt; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .hero { display: grid; grid-template-columns: 1.08fr 1fr; gap: 0.2in; align-items: center; margin-top: 0.42in; }
+  .hero h1 { font-family: var(--serif); font-weight: 700; font-size: 52pt; line-height: 1.02; letter-spacing: -0.02em; }
+  .hero h1 .num { color: var(--accent); }
+  .hero .rule { height: 1.5px; width: 1.1in; background: var(--ink); margin: 0.24in 0 0.16in; }
+  .hero .sub { font-size: 8.4pt; font-weight: 600; letter-spacing: 0.12em; line-height: 1.65; text-transform: uppercase; color: #3F3D39; max-width: 3.3in; }
+  .hub svg { width: 100%; height: auto; display: block; }
+
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid #D4D0C9; border-bottom: 1px solid #D4D0C9; margin-top: 0.36in; padding: 0.2in 0; }
+  .stat { padding: 0 0.12in; border-left: 1px solid var(--line); }
+  .stat:first-child { border-left: 0; padding-left: 0; }
+  .stat .n { font-family: var(--serif); font-weight: 700; font-size: 30pt; line-height: 1; color: var(--accent); }
+  .stat .l { font-size: 8pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 8px; }
+  .stat .s { font-size: 7.4pt; color: var(--muted); margin-top: 2px; }
+
+  .contents { margin-top: 0.34in; }
+  .eyebrow { font-size: 7.6pt; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+  .contents h2 { font-family: var(--serif); font-weight: 700; font-size: 20pt; margin: 4px 0 10px; }
+  .toc { list-style: none; }
+  .toc li { display: grid; grid-template-columns: 0.5in 1fr auto; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .toc li:first-child { border-top: 1px solid var(--line); }
+  .toc .i { font-family: var(--serif); font-weight: 700; font-size: 13pt; color: var(--accent); }
+  .toc .t { font-weight: 700; font-size: 10.6pt; }
+  .toc .p { font-weight: 600; font-size: 9pt; color: var(--muted); letter-spacing: 0.06em; }
+
+  .banner { margin-top: auto; background: var(--accent); color: #FFFFFF; border-radius: 14px; padding: 0.24in 0.3in; text-align: center; font-weight: 800; font-size: 17pt; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  /* Inner pages */
+  .head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .head .brand { font-size: 10.5pt; }
+  .head .brand svg { width: 20px; height: 20px; }
+  .head .sec { font-size: 7.4pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .title { margin-top: 0.26in; }
+  .title h2 { font-family: var(--serif); font-weight: 700; font-size: 28pt; line-height: 1.08; letter-spacing: -0.015em; margin-top: 6px; }
+  .lede { font-size: 10.4pt; line-height: 1.55; color: #3F3D39; margin-top: 10px; max-width: 6.4in; }
+
+  .cards { display: grid; gap: 0.16in; margin-top: 0.24in; }
+  .cards.two { grid-template-columns: 1fr 1fr; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 0.17in 0.19in 0.15in; background: #FFFFFF; border-top: 3px solid var(--accent); }
+  .card .no { font-size: 7.2pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+  .card h3 { font-family: var(--serif); font-weight: 700; font-size: 14pt; line-height: 1.2; margin: 3px 0 8px; }
+  .row { display: grid; grid-template-columns: 0.98in 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 8.9pt; line-height: 1.45; }
+  .row b { font-size: 7.2pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); padding-top: 1.5px; }
+  .card.wide .row { grid-template-columns: 1.1in 1fr; }
+
+  .box { border: 1px solid var(--line); border-radius: 10px; background: var(--soft); padding: 0.17in 0.2in; margin-top: 0.2in; }
+  .box h4 { font-size: 7.6pt; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .checks { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .checks div { border-left: 2px solid var(--accent); padding-left: 8px; font-size: 8.4pt; line-height: 1.4; }
+  .checks strong { display: block; font-size: 9pt; }
+  .script { font-size: 9.4pt; line-height: 1.55; background: #FFFFFF; border: 1px dashed #D4CCC0; border-radius: 8px; padding: 10px 12px; }
+  .list { list-style: none; columns: 2; column-gap: 0.3in; }
+  .list li { position: relative; padding-left: 14px; margin-bottom: 5px; font-size: 8.9pt; line-height: 1.42; break-inside: avoid; }
+  .list li::before { content: ""; position: absolute; left: 0; top: 6px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .list.one { columns: 1; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; }
+
+  .dark { background: var(--ink); color: #FFFFFF; border-radius: 12px; padding: 0.22in 0.26in; margin-top: 0.2in; }
+  .dark .eyebrow { color: var(--accent); }
+  .dark h4 { font-family: var(--serif); font-weight: 700; font-size: 16pt; line-height: 1.25; margin: 5px 0 10px; }
+  .dark .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .dark .grid3 div { border-top: 1px solid #3F3F46; padding-top: 8px; font-size: 8.7pt; line-height: 1.45; color: #E4E4E7; }
+  .dark .grid3 strong { display: block; color: #FFFFFF; font-size: 9.2pt; margin-bottom: 2px; }
+
+  .channels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.14in; margin-top: 0.2in; }
+  .channels > div { border: 1px solid var(--line); border-radius: 10px; padding: 0.13in 0.16in; }
+  .channels .k { font-family: var(--serif); font-weight: 700; font-size: 13pt; }
+  .channels .k span { color: var(--accent); }
+  .channels p { font-size: 8.6pt; line-height: 1.45; color: #3F3D39; margin-top: 3px; }
+
+  .flow { list-style: none; margin-top: 0.18in; border-top: 1px solid var(--line); }
+  .flow li { display: grid; grid-template-columns: 0.42in 1.55in 1fr; gap: 10px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 8.9pt; line-height: 1.42; }
+  .flow .i { font-family: var(--serif); font-weight: 700; font-size: 12pt; color: var(--accent); }
+  .flow .w { font-weight: 800; font-size: 7.8pt; letter-spacing: 0.1em; text-transform: uppercase; }
+  .cta { display: flex; justify-content: space-between; align-items: center; gap: 0.2in; margin-top: 14px; padding-top: 14px; border-top: 1px solid #3F3F46; }
+  .cta p { font-size: 9.4pt; line-height: 1.5; color: #E4E4E7; }
+  .cta p strong { color: #FFFFFF; }
+  .cta .btn { flex: none; background: var(--accent); color: #FFFFFF; font-weight: 800; font-size: 9pt; letter-spacing: 0.08em; text-transform: uppercase; padding: 11px 16px; border-radius: 8px; text-align: center; line-height: 1.35; }
+
+  .foot { margin-top: auto; display: flex; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--line); font-size: 7.4pt; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .foot .pn { color: var(--accent); }
+
+  .ag { border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 10px; padding: 0.13in 0.17in 0.12in; background:#FFFFFF; }
+  .ag .top { display:flex; align-items:baseline; gap:10px; }
+  .ag .no { font-size: 7pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); white-space:nowrap; }
+  .ag h3 { font-family: var(--serif); font-weight: 700; font-size: 13pt; line-height: 1.2; }
+  .ag .role { font-size: 8.6pt; color:#3F3D39; margin: 3px 0 6px; line-height:1.4; }
+  .ag .lab { font-size: 6.8pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); margin: 6px 0 3px; }
+  .ag ol.ck { list-style:none; counter-reset:c; }
+  .ag ol.ck li { counter-increment:c; position:relative; padding-left:17px; font-size:8.4pt; line-height:1.38; margin-bottom:2px; }
+  .ag ol.ck li::before { content:counter(c); position:absolute; left:0; top:1px; width:12px; height:12px; border-radius:50%; background:var(--accent); color:#fff; font-size:6.6pt; font-weight:800; text-align:center; line-height:12px; }
+  .ag .mf { margin-top:7px; border-top:1px solid var(--line); padding-top:6px; display:grid; grid-template-columns: 0.62in 1fr; row-gap:4px; column-gap:8px; font-size:8.3pt; line-height:1.38; }
+  .ag .mf b { font-size:6.8pt; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; padding-top:1.5px; }
+  .ag .mf b.m { color: var(--accent); }
+  .ag.wide { display:grid; grid-template-columns: 1fr 1fr; column-gap: 0.2in; }
+  .ag.wide .hd { grid-column: 1 / -1; }
+  .ag.wide .mf { margin-top:0; border-top:0; padding-top:0; border-left:1px solid var(--line); padding-left:0.16in; align-content:start; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:0.14in; margin-top:0.18in; }
+  .stack { display:grid; gap:0.13in; margin-top:0.18in; }
+  .title { margin-top: 0.2in; }
+  .title h2 { font-size: 24pt; }
+  .lede { font-size: 9.6pt; margin-top: 6px; }
+  .box { margin-top: 0.14in; padding: 0.13in 0.17in; }
+  .tick { list-style:none; }
+  .tick li { position:relative; padding-left:18px; font-size:8.5pt; line-height:1.4; margin-bottom:3px; }
+  .tick li::before { content:""; position:absolute; left:0; top:2px; width:10px; height:10px; border:1.5px solid var(--accent); border-radius:2px; }
+  .outline { list-style:none; display:grid; grid-template-columns: repeat(3,1fr); gap:8px 12px; }
+  .outline li { border-top:2px solid var(--accent); padding-top:5px; font-size:8.2pt; line-height:1.38; }
+  .outline li strong { display:block; font-size:8.8pt; }
+  .outline li span.n { color:var(--accent); font-weight:800; margin-right:4px; }
+  .score { width:100%; border-collapse:collapse; }
+  .score td { border-bottom:1px solid var(--line); padding:5px 0; font-size:8.6pt; line-height:1.35; vertical-align:middle; }
+  .score td.q { padding-right:10px; }
+  .score td.n { width:22px; font-family:var(--serif); font-weight:700; color:var(--accent); font-size:10.5pt; }
+  .score td.yn { width:96px; text-align:right; white-space:nowrap; font-size:7.2pt; font-weight:800; letter-spacing:.1em; }
+  .score td.yn .bx { display:inline-block; width:11px; height:11px; border:1.5px solid var(--ink); border-radius:2px; vertical-align:-2px; margin:0 3px 0 8px; }
+  .scorekey { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:7px; font-size:8pt; line-height:1.35; }
+  .scorekey div { background:#FFFFFF; border:1px solid var(--line); border-radius:6px; padding:5px 8px; }
+  .scorekey strong { color:var(--accent); }
+  .flow { margin-top: 0.12in; }
+  .flow li { padding: 2.5px 0; font-size: 8.4pt; grid-template-columns: 0.36in 1.25in 1fr; }
+  .dark { margin-top: 0.14in; padding: 0.17in 0.22in; }
+  .dark h4 { font-size: 13.5pt; margin: 3px 0 8px; }
+  .cta { margin-top: 10px; padding-top: 10px; }
+  .page { padding: 0.5in 0.6in 0.42in; }
+  .title { margin-top: 0.15in; }
+  .title h2 { font-size: 22pt; }
+  .lede { font-size: 9.3pt; line-height: 1.45; }
+  .grid2, .stack { margin-top: 0.14in; gap: 0.11in; }
+  .ag { padding: 0.11in 0.15in 0.1in; }
+  .ag .role { margin: 2px 0 4px; }
+  .ag .lab { margin: 4px 0 2px; }
+  .ag ol.ck li { font-size: 8.2pt; line-height: 1.34; }
+  .ag .mf { font-size: 8.1pt; line-height: 1.34; row-gap: 3px; }
+  .box { margin-top: 0.11in; padding: 0.11in 0.15in; }
+  .box h4 { margin-bottom: 6px; }
+  .channels { margin-top: 0.11in; }
+  .channels > div { padding: 0.11in 0.15in; }
+  .dark { margin-top: 0.11in; }
+  .foot { padding-top: 8px; }
+  .score td { padding: 3.5px 0; }
+  /* cover */
+  .hero { margin-top: 0.3in; }
+  .hero h1 { font-size: 48pt; }
+  .stats { margin-top: 0.28in; padding: 0.16in 0; }
+  .contents { margin-top: 0.26in; }
+  .toc li { padding: 6px 0; }
+  .banner { padding: 0.2in 0.3in; }
+</style>
+</head>
+<body>
+
+<!-- Shared icon: terracotta roof over a square -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 32 32">
+      <rect x="0" y="0" width="32" height="32" rx="7" fill="#D96B43"/>
+      <path d="M7 15.5 L16 8 L25 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="11" y="16.5" width="10" height="8" rx="1" fill="#FFFFFF"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ PAGE 1: COVER ============ -->
+<section class="page">
+  <div class="cover-top">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="tag">Local SEO Field Guide</div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1><span class="num">12</span> AI Agents<br>for Local<br>SEO</h1>
+      <div class="rule"></div>
+      <p class="sub">Built for home-service contractors. One system from Google Maps top 3 to AI search visibility.</p>
+    </div>
+    <div class="hub">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+        <circle cx="200" cy="200" r="142" fill="none" stroke="#E5E0D8" stroke-width="1"/>
+        <g stroke="#D9D2C7" stroke-width="1.4">
+          <line x1="200" y1="200" x2="200" y2="58"/>
+          <line x1="200" y1="200" x2="300.4" y2="99.6"/>
+          <line x1="200" y1="200" x2="342" y2="200"/>
+          <line x1="200" y1="200" x2="300.4" y2="300.4"/>
+          <line x1="200" y1="200" x2="200" y2="342"/>
+          <line x1="200" y1="200" x2="99.6" y2="300.4"/>
+          <line x1="200" y1="200" x2="58" y2="200"/>
+          <line x1="200" y1="200" x2="99.6" y2="99.6"/>
+        </g>
+        <circle cx="200" cy="200" r="56" fill="#18181B"/>
+        <circle cx="200" cy="200" r="62" fill="none" stroke="#D96B43" stroke-width="1.5"/>
+        <text x="200" y="205" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">McGrath<tspan fill="#D96B43">Ai</tspan></text>
+        <g fill="#FFFFFF" stroke="#D96B43" stroke-width="2.6">
+          <circle cx="200" cy="58" r="37"/>
+          <circle cx="300.4" cy="99.6" r="37"/>
+          <circle cx="342" cy="200" r="37"/>
+          <circle cx="300.4" cy="300.4" r="37"/>
+          <circle cx="200" cy="342" r="37"/>
+          <circle cx="99.6" cy="300.4" r="37"/>
+          <circle cx="58" cy="200" r="37"/>
+          <circle cx="99.6" cy="99.6" r="37"/>
+        </g>
+        <g font-size="9.2" font-weight="800" fill="#18181B" text-anchor="middle" letter-spacing="0.6">
+          <text x="200" y="55">MAPS<tspan x="200" dy="11">AUDIT</tspan></text>
+          <text x="300.4" y="102.8">GBP</text>
+          <text x="342" y="203.2">REVIEWS</text>
+          <text x="300.4" y="303.6">PHOTOS</text>
+          <text x="200" y="339">SERVICE<tspan x="200" dy="11">PAGES</tspan></text>
+          <text x="99.6" y="297.4">AREA<tspan x="99.6" dy="11">PAGES</tspan></text>
+          <text x="58" y="203.2" font-size="8.4" letter-spacing="0.3">CITATIONS</text>
+          <text x="99.6" y="96.6">AI<tspan x="99.6" dy="11">SEARCH</tspan></text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">12</div><div class="l">Agents</div><div class="s">Maps to AI search</div></div>
+    <div class="stat"><div class="n">7</div><div class="l">Workflows</div><div class="s">Audit to reporting</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">Core Checks</div><div class="s">Categories to reviews</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">Channels</div><div class="s">Maps, Organic, AI</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">System</div><div class="s">Built for contractors</div></div>
+  </div>
+
+  <div class="contents">
+    <div class="eyebrow">Inside this guide</div>
+    <h2>Contents</h2>
+    <ol class="toc">
+      <li><span class="i">01</span><span class="t">The Google Maps audit and GBP setup</span><span class="p">02</span></li>
+      <li><span class="i">02</span><span class="t">Reviews, photos and trust signals</span><span class="p">03</span></li>
+      <li><span class="i">03</span><span class="t">Local service and town area pages</span><span class="p">04</span></li>
+      <li><span class="i">04</span><span class="t">Technical, citations and AI search</span><span class="p">05</span></li>
+      <li><span class="i">05</span><span class="t">How the 12-agent workflow runs</span><span class="p">06</span></li>
+    </ol>
+  </div>
+
+  <div class="banner">Comment "MAPS" for free access</div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+  <div class="head">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="sec">Section 01 / Agents 1 to 4</div>
+  </div>
+  <div class="title"><div class="eyebrow">Google Maps audit and GBP setup</div><h2>Find out where you stand, then fix your Google profile.</h2><p class="lede">The map pack is the 3 businesses Google shows under the map for a trade and a town. Google ranks them on relevance, distance and prominence. These 4 agents check all three.</p></div>
+  <div class="grid2"><div class="ag"><div class="hd"><div class="top"><span class="no">Agent 01</span><h3>Local Competitor Analyst</h3></div><div class="role">Finds the 3 businesses beating you in each town, and why.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Their primary GBP category vs. yours.</li><li>Their review count and new reviews in the last 90 days vs. yours.</li><li>Whether their site has a page for that service and that town.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Comparing yourself to the biggest company in the state instead of the 3 businesses beating you in your own town.</span><b>Fix</b><span>Search "trade + town" for each town you serve. Write down only those top 3 and close the gap one item at a time.</span><b>Output</b><span>A one-page competitor sheet per town.</span></div></div><div class="ag"><div class="hd"><div class="top"><span class="no">Agent 02</span><h3>Map Pack Auditor</h3></div><div class="role">Shows where you rank across your whole service area.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Your map rank for "trade + town" in every town you serve.</li><li>Your rank for your top 3 money jobs, not only your main trade.</li><li>Towns where you are not in the top 20 at all.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Checking your rank from your own shop or house, where you always look good.</span><b>Fix</b><span>Check from the center of each town, or use a grid rank tool, and log it on the same day every month.</span><b>Output</b><span>A rank table by town and by job.</span></div></div><div class="ag"><div class="hd"><div class="top"><span class="no">Agent 03</span><h3>Category Optimizer</h3></div><div class="role">Sets the categories that decide which searches you show up for.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Primary vs. secondary GBP categories.</li><li>Your secondary categories vs. the top 3 Map Pack competitors.</li><li>The services listed under each category.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Primary category set to a broad one like "Contractor" when the jobs you want are roofs.</span><b>Fix</b><span>Make your main trade the primary, such as "Roofing contractor". Add secondaries only for work you really do.</span><b>Output</b><span>A category and services list ready to paste.</span></div></div><div class="ag"><div class="hd"><div class="top"><span class="no">Agent 04</span><h3>Service Area Specialist</h3></div><div class="role">Gets your location, towns and contact details right.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Storefront or service-area setup. Hide the address if customers never come to you.</li><li>Service area towns vs. where you actually work.</li><li>Name, phone and hours match your website.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Keywords stuffed into the business name, like "Smith Plumbing Best Plumber West Hartford".</span><b>Fix</b><span>Use your real registered name. Put services and towns in categories and on your website. Keyword names can get a profile suspended.</span><b>Output</b><span>A profile checklist with every field marked OK or fix.</span></div></div></div>
+  <div class="box">
+    <h4>The 5 core checks</h4>
+    <div class="checks">
+      <div><strong>Categories</strong>Primary matches your main job.</div>
+      <div><strong>Name</strong>Real business name, no keywords.</div>
+      <div><strong>Service area</strong>Towns you actually work in.</div>
+      <div><strong>Hours and phone</strong>Same on GBP, site and listings.</div>
+      <div><strong>Reviews</strong>Steady new reviews, all answered.</div>
+    </div>
+  </div>
+  <div class="foot"><span>McGrathAi / 12 AI Agents for Local SEO</span><span class="pn">02</span></div>
+</section>
+<!-- ============ PAGE 3 ============ -->
+<section class="page">
+  <div class="head">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="sec">Section 02 / Agents 5 and 6</div>
+  </div>
+  <div class="title"><div class="eyebrow">Reviews, photos and trust signals</div><h2>Prove you show up and do good work, every week.</h2><p class="lede">Reviews and photos are the part of your ranking you control every week. Real reviews, every one answered, and real job photos show Google and the homeowner you are active and local.</p></div>
+  <div class="stack"><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 05</span><h3>Review Reply Writer</h3></div><div class="role">Answers every review and keeps new ones coming in.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Review count and reply rate vs. the top 3 Map Pack competitors.</li><li>New reviews per month vs. the top 3.</li><li>Unanswered reviews, most of all 1 to 3 stars.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Ignoring a bad review, or arguing with the customer in public.</span><b>Fix</b><span>Reply within 48 hours. Thank them, own what is fair, give a number to call to make it right. Four sentences max.</span><b>Output</b><span>Draft replies for every new review, ready for your yes.</span></div></div><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 06</span><h3>Job Photo Strategist</h3></div><div class="role">Keeps real job photos going up on your profile every week.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Real job photos uploaded weekly (date of your last upload).</li><li>Your photo count vs. the top 3.</li><li>Stock photos, or a profile with only a logo.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Uploading 40 photos at setup, then nothing for a year.</span><b>Fix</b><span>Upload 3 to 5 real job photos every week. Shoot before and after from the same spot.</span><b>Output</b><span>A weekly shot list and an upload log.</span></div></div></div>
+  <div class="split">
+    <div class="box">
+      <h4>Review reply template (trade + town)</h4>
+      <div class="script">Thanks, [first name]! We were glad to help with the [job, e.g. water heater replacement] at your home in [town]. [One detail from the job, e.g. Glad we could get it done the same day.] If you ever need [trade] help again, call us at [phone]. [Your name], [Company]</div>
+      <ul class="list one" style="margin-top:8px">
+        <li>Use the job and the town in plain words, once each.</li>
+        <li>Never offer a discount or gift for a review. Google does not allow it.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h4>Weekly photo checklist</h4>
+      <ul class="tick">
+        <li>Before photo: the problem, wide and close.</li>
+        <li>During photo: the crew at work.</li>
+        <li>After photo: same spot as the before.</li>
+        <li>Truck, sign or uniform with your logo on site.</li>
+        <li>3 to 5 photos uploaded to your Google profile.</li>
+        <li>Best 1 or 2 added to the matching service page.</li>
+        <li>No stock photos. No filters. No text on the image.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box">
+    <h4>Review ask: text it the day the job ends</h4>
+    <div class="script">Hi [first name], thanks for having us out for the [job] in [town]. If you were happy with the work, a short Google review helps a local business like ours a lot: [review link]. Thank you, [your name]</div>
+    <ul class="list" style="margin-top:8px">
+      <li>Ask every customer, the same way, every time.</li>
+      <li>Send it while the job is fresh, the same day.</li>
+      <li>Get your review link from your Google profile: "Ask for reviews".</li>
+      <li>Never write, buy or swap reviews.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>McGrathAi / 12 AI Agents for Local SEO</span><span class="pn">03</span></div>
+</section>
+<!-- ============ PAGE 4 ============ -->
+<section class="page">
+  <div class="head">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="sec">Section 03 / Agents 7 and 8</div>
+  </div>
+  <div class="title"><div class="eyebrow">Local service and town area pages</div><h2>One page for each service, one page for each town.</h2><p class="lede">Google reads your website to decide what you do and where. One "Services" page gives it little to work with. A page for each service and each town gives it a clear answer.</p></div>
+  <div class="stack"><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 07</span><h3>Service Page Writer</h3></div><div class="role">Writes one page for each service you want more calls for.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Dedicated service + town pages vs. one generic Services page.</li><li>Page title and main heading include the service and the town.</li><li>Phone number and real job photos at the top of the page.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>One "Services" page with 15 jobs in a bullet list.</span><b>Fix</b><span>Give each money job its own page using the 6-section outline below. Link each one from your home page.</span><b>Output</b><span>Service pages written and ready to publish.</span></div></div><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 08</span><h3>Town Area Page Builder</h3></div><div class="role">Builds a real page for each main town you serve.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>A page for each main town in your service area.</li><li>Unique text on each page, not a copy with the name swapped.</li><li>Links from each town page to your service pages.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>30 town pages with the same text and only the town name changed.</span><b>Fix</b><span>Start with your 5 best towns. Write each one around real jobs you did there and the homes common in that town.</span><b>Output</b><span>Town pages linked to your services and home page.</span></div></div></div>
+  <div class="box">
+    <h4>The 6-section outline of a local service page that gets calls</h4>
+    <ol class="outline">
+      <li><strong><span class="n">1</span>Headline and call button</strong>"Service in Town, CT" with your phone number at the very top.</li>
+      <li><strong><span class="n">2</span>The problem</strong>What the homeowner is dealing with, in their words, in 2 or 3 lines.</li>
+      <li><strong><span class="n">3</span>How the job works</strong>The steps from first call to clean-up, and what is included.</li>
+      <li><strong><span class="n">4</span>Proof</strong>Your own before and after photos and reviews that mention this job.</li>
+      <li><strong><span class="n">5</span>Towns served</strong>The towns you do this job in, each linked to its town page.</li>
+      <li><strong><span class="n">6</span>FAQs and last call</strong>4 to 6 questions you hear on the phone, then the number and a form.</li>
+    </ol>
+  </div>
+  <div class="dark">
+    <div class="eyebrow">Summary</div>
+    <h4>One service per page, one town per page, real proof on every page.</h4>
+    <div class="grid3">
+      <div><strong>Clear</strong>The first line says what you do and where.</div>
+      <div><strong>Unique</strong>Each page is written for that job or that town.</div>
+      <div><strong>Proven</strong>Your photos, your jobs, your reviews.</div>
+    </div>
+  </div>
+  <div class="foot"><span>McGrathAi / 12 AI Agents for Local SEO</span><span class="pn">04</span></div>
+</section>
+<!-- ============ PAGE 5 ============ -->
+<section class="page">
+  <div class="head">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="sec">Section 04 / Agents 9 to 11</div>
+  </div>
+  <div class="title"><div class="eyebrow">Technical, citations and AI search</div><h2>Make the whole web tell the same story about you.</h2><p class="lede">Google checks your details against other sites. AI tools like ChatGPT, Gemini and Google AI Overviews pull from those same sites when someone asks who to hire.</p></div>
+  <div class="stack"><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 09</span><h3>Local Citation Checker</h3></div><div class="role">Makes your name, address and phone the same everywhere.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>NAP (name, address, phone) consistency across directories.</li><li>Old numbers or addresses on Apple Maps, Bing, Yelp, Facebook, BBB and Angi.</li><li>Duplicate listings for the same business.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>You changed your phone number or moved, and the old details are still live on 10 sites.</span><b>Fix</b><span>Write one master version of your name, address and phone. Update Apple, Bing, Yelp and Facebook first, then merge duplicates.</span><b>Output</b><span>A citation sheet with a fix link for each listing.</span></div></div><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 10</span><h3>Schema Reviewer</h3></div><div class="role">Makes your website easy for Google and AI tools to read.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>LocalBusiness schema with name, phone, hours and service area.</li><li>Page titles that say the trade and the town.</li><li>Tap-to-call and load speed on a phone.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>No schema at all, and the home page title is just "Home".</span><b>Fix</b><span>Add LocalBusiness schema, test it in Google's Rich Results Test, and title the page "Trade in Town, CT | Company".</span><b>Output</b><span>A short fix list with the schema code ready to add.</span></div></div><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 11</span><h3>AI Search Analyst</h3></div><div class="role">Tracks whether AI tools name you when homeowners ask who to hire.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Whether ChatGPT, Gemini and Google AI Overviews name you for "best trade in town".</li><li>Which websites those answers cite.</li><li>Whether you are listed and reviewed on those websites.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Only watching Google and ignoring the sites AI tools quote, like Yelp, BBB, Angi and local "best of" lists.</span><b>Fix</b><span>Get listed and reviewed on the top 3 sources the AI answers cite for your trade and town.</span><b>Output</b><span>An AI visibility sheet with the next sources to target.</span></div></div></div>
+  <div class="channels" style="margin-top:0.16in">
+    <div><div class="k"><span>01</span> Maps</div><p>Your Google profile and the map pack. Where most local calls start.</p></div>
+    <div><div class="k"><span>02</span> Organic</div><p>Your service and town pages in the results under the map.</p></div>
+    <div><div class="k"><span>03</span> AI</div><p>Who AI tools name, and the sites they quote, when asked who to hire.</p></div>
+  </div>
+  <div class="foot"><span>McGrathAi / 12 AI Agents for Local SEO</span><span class="pn">05</span></div>
+</section>
+<!-- ============ PAGE 6 ============ -->
+<section class="page">
+  <div class="head">
+    <div class="brand"><svg><use href="#mark"/></svg><span>McGrath<span class="ai">Ai</span></span></div>
+    <div class="sec">Section 05 / Agent 12 and the workflow</div>
+  </div>
+  <div class="title"><div class="eyebrow">Reporting and how the workflow runs</div><h2>12 agents, 7 workflows, one week at a time.</h2><p class="lede">Local SEO works when the same small jobs get done every week. Agent 12 tracks the results and the flow below keeps the rest in order.</p></div>
+  <div class="stack"><div class="ag wide"><div class="hd"><div class="top"><span class="no">Agent 12</span><h3>Map Pack Reporter</h3></div><div class="role">Shows what changed and what to do next, in plain numbers.</div></div><div><div class="lab">It checks</div><ol class="ck"><li>Rank change by town since last month.</li><li>Calls, direction requests and website clicks from your profile.</li><li>New reviews and photos added vs. the plan.</li></ol></div><div class="mf"><b class="m">Mistake</b><span>Judging your SEO by one search on your own phone, or by gut feel.</span><b>Fix</b><span>Same searches, same towns, same day each month. Compare the numbers, not the feeling.</span><b>Output</b><span>A one-page monthly report with next month's 3 tasks.</span></div></div></div>
+  <ol class="flow">
+    <li><span class="i">01</span><span class="w">Audit</span><span>Agents 01 and 02: top 3 and your rank in each town.</span></li>
+    <li><span class="i">02</span><span class="w">Profile</span><span>Agents 03 and 04: categories, services, service area, name, phone, hours.</span></li>
+    <li><span class="i">03</span><span class="w">Reviews</span><span>Agent 05: reply drafts. You send the review ask after every job.</span></li>
+    <li><span class="i">04</span><span class="w">Photos</span><span>Agent 06: this week's 3 to 5 job photos uploaded.</span></li>
+    <li><span class="i">05</span><span class="w">Pages</span><span>Agents 07 and 08: one new or improved service or town page.</span></li>
+    <li><span class="i">06</span><span class="w">Citations and AI</span><span>Agents 09, 10 and 11: listings, schema and AI sources.</span></li>
+    <li><span class="i">07</span><span class="w">Report</span><span>Agent 12: one-page report and next month's 3 tasks.</span></li>
+  </ol>
+  <div class="box">
+    <h4>2-minute self-audit: grade your own Google profile</h4>
+    <table class="score">
+      <tr><td class="n">1</td><td class="q">Is your primary category the job you want the most calls for?</td><td class="yn"><span class="bx"></span>YES<span class="bx"></span>NO</td></tr>
+      <tr><td class="n">2</td><td class="q">Do you have more reviews than the #3 business for "your trade + your town"?</td><td class="yn"><span class="bx"></span>YES<span class="bx"></span>NO</td></tr>
+      <tr><td class="n">3</td><td class="q">Have you replied to every review from the last 90 days?</td><td class="yn"><span class="bx"></span>YES<span class="bx"></span>NO</td></tr>
+      <tr><td class="n">4</td><td class="q">Did you upload real job photos in the last 7 days?</td><td class="yn"><span class="bx"></span>YES<span class="bx"></span>NO</td></tr>
+      <tr><td class="n">5</td><td class="q">Does your website have its own page for your main service in your main town?</td><td class="yn"><span class="bx"></span>YES<span class="bx"></span>NO</td></tr>
+    </table>
+    <div class="scorekey">
+      <div><strong>5 yes:</strong> keep it up and track it monthly.</div>
+      <div><strong>3 or 4 yes:</strong> fix each no this month.</div>
+      <div><strong>0 to 2 yes:</strong> start with the Maps audit on page 2.</div>
+    </div>
+  </div>
+  <div class="dark">
+    <div class="eyebrow">Summary</div>
+    <h4>Fix the profile, earn the proof, build the pages, then measure every month.</h4>
+    <div class="cta">
+      <p><strong>Want to see where you stand on Google Maps?</strong><br>Text Owen McGrath at (860) 978-4178 or visit mcgrath-ai.com for a free 2-minute Google Maps video of your business.</p>
+      <div class="btn">Free 2-minute<br>Maps video</div>
+    </div>
+  </div>
+  <div class="foot"><span>McGrathAi / 12 AI Agents for Local SEO</span><span class="pn">06</span></div>
+</section>
+
+</body>
+</html>
