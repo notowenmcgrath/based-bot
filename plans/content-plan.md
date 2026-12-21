@@ -93,5 +93,6 @@ Review this every December.
 Page: https://claude.ai/artifact/K26r1urDEkmVG2uDrBPxVc (source pages/content-plan/index.html)
 - Best so far: 805 views (Day 4 of the class test). Targets, not promises: average 1,000 in January, 2,500 by March, 5,000 by June, 10,000 by September 2027.
 - Two lanes. Reach videos (3 a week, for anyone, under 30 s): Monday build in public, Wednesday door-to-door story, Tuesday personal cut progress. Client videos (3 a week, for contractors): Tuesday Maps search, Thursday which site would you call, Friday profile tip.
+- Friday scripts use both lanes (Owen's choice, Sunday 20 December 2026). Warm-up weeks: one reach script, one client script.
 - Five easy formats, under 30 minutes each: screen + face, one-take talk, green screen react, POV + text, numbers update.
 - Test loop: check at 48 hours; 2x your average or more = make 3 more like it; repost winners with 3 new hooks; under half = same topic, new hook, shorter.

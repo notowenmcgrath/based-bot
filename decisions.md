@@ -36,3 +36,4 @@
 - (Monday 14 December 2026) Morning send run now runs every day, Sundays included (Owen's call). The run works on its own; Owen's Sunday stays free of business tasks.
 - (Monday 14 December 2026) Sprinkler Pros Ltd (Avon, form lead 3 December): Owen confirmed fake. No contact. Tracker row 85 Status = Fake: no action.
 - Friday 18 December 2026: content plan for McGrathAi and personal accounts (plans/content-plan.md). Based Bot drafts next week's McGrathAi scripts every Friday (scheduled task, 1:37 PM Eastern).
+- Sunday 20 December 2026: Friday scripts follow both lanes from Road to 10k: reach (Monday build in public, Wednesday door-to-door) and client (Tuesday Maps search, Thursday website comparison, Friday profile tip). Scheduled task updated.
